@@ -2,7 +2,7 @@
  "provider": "xai",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-11-29T15:34:33Z",
+ "retrieved_at": "2026-11-30T19:14:25Z",
  "sources": {
   "listing": "https://api.x.ai/v1/models",
   "language_models": "https://api.x.ai/v1/language-models",
@@ -173,7 +173,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -341,7 +341,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -491,7 +491,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -644,7 +644,7 @@
      }
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unexpected capability value '`none`, `low`, `medium`, `high`, `xhigh`' for 'reasoning efforts (supported)'",
@@ -767,7 +767,7 @@
     "object": "model",
     "language_model": {
      "id": "grok-4.5",
-     "fingerprint": "fp_6c4a00f5ce",
+     "fingerprint": "fp_6413ab372b",
      "created": 1782691200,
      "object": "model",
      "owned_by": "xai",
@@ -803,7 +803,7 @@
      }
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unexpected capability value '`low`, `medium`, `high`, `xhigh`' for 'reasoning efforts (supported)'",
@@ -925,7 +925,7 @@
     "object": "model",
     "language_model": {
      "id": "grok-4.6",
-     "fingerprint": "fp_a93a75f155",
+     "fingerprint": "fp_f9bb674a24",
      "created": 1785974400,
      "object": "model",
      "owned_by": "xai",
@@ -960,7 +960,7 @@
      }
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unexpected capability value '`low`, `medium`, `high`, `xhigh`' for 'reasoning efforts (supported)'",
@@ -1082,7 +1082,7 @@
     "object": "model",
     "language_model": {
      "id": "grok-4.7",
-     "fingerprint": "fp_d4911ba3a2",
+     "fingerprint": "fp_383db87648",
      "created": 1788307200,
      "object": "model",
      "owned_by": "xai",
@@ -1117,7 +1117,7 @@
      }
     }
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unexpected capability value '`low`, `medium`, `high`, `xhigh`' for 'reasoning efforts (supported)'",
@@ -1216,7 +1216,7 @@
     "owned_by": "xai",
     "object": "model"
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1304,7 +1304,7 @@
     "owned_by": "xai",
     "object": "model"
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1392,7 +1392,7 @@
     "owned_by": "xai",
     "object": "model"
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1487,7 +1487,7 @@
     "owned_by": "xai",
     "object": "model"
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1575,7 +1575,7 @@
     "owned_by": "xai",
     "object": "model"
    },
-   "retrieved_at": "2026-11-29T15:34:32Z",
+   "retrieved_at": "2026-11-30T19:14:25Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   }
