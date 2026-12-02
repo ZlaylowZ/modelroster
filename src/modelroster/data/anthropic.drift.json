@@ -1,22 +1,18 @@
 {
  "provider": "anthropic",
  "first_run": false,
- "previous_retrieved_at": "2026-11-29T15:34:14Z",
- "retrieved_at": "2026-11-30T19:14:08Z",
+ "previous_retrieved_at": "2026-11-30T19:14:08Z",
+ "retrieved_at": "2026-12-02T02:31:31Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
-  "previous": 15,
+  "previous": 14,
   "current": 14
  },
  "added_models": [],
- "removed_models": [
-  "claude-sonnet-4-5-20250929"
- ],
+ "removed_models": [],
  "added_families": [],
- "removed_families": [
-  "claude-sonnet-4-5-20250929"
- ],
+ "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
  "changed_capabilities": {},

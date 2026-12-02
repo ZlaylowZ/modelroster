@@ -1,24 +1,67 @@
 {
  "provider": "openai",
  "first_run": false,
- "previous_retrieved_at": "2026-11-29T15:34:32Z",
- "retrieved_at": "2026-11-30T19:14:24Z",
+ "previous_retrieved_at": "2026-11-30T19:14:24Z",
+ "retrieved_at": "2026-12-02T02:31:49Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 103,
-  "current": 103
+  "current": 100
  },
  "added_models": [],
- "removed_models": [],
+ "removed_models": [
+  "chatgpt-image-latest",
+  "gpt-image-1-mini",
+  "gpt-image-1.5"
+ ],
  "added_families": [],
- "removed_families": [],
+ "removed_families": [
+  "chatgpt-image-latest",
+  "gpt-image-1-mini",
+  "gpt-image-1.5"
+ ],
  "new_snapshots": [],
- "removed_snapshots": [],
- "changed_capabilities": {},
+ "removed_snapshots": [
+  "chatgpt-image-latest",
+  "gpt-image-1-mini",
+  "gpt-image-1.5-2025-12-16"
+ ],
+ "changed_capabilities": {
+  "gpt-5.6-sol": [
+   [
+    "pricing.cached_input",
+    "0.4",
+    "0.5"
+   ],
+   [
+    "pricing.input",
+    "4.0",
+    "5.0"
+   ],
+   [
+    "pricing.output",
+    "20.0",
+    "30.0"
+   ]
+  ],
+  "gpt-live-1": [
+   [
+    "deprecated",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-realtime-2": [
+   [
+    "deprecated",
+    "unknown",
+    "true"
+   ]
+  ]
+ },
  "warnings": [
   "chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "chatgpt-image-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4.1-2025-04-14: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4.1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -86,8 +129,6 @@
   "gpt-audio-2025-08-28: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-audio-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-audio-mini-2025-12-15: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-image-1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-image-1.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-image-2: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-image-2-2026-04-21: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-image-2.5-flare: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -131,7 +172,10 @@
   "gpt-6-cyber: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-oss-120b: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-oss-20b: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-1.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "chatgpt-image-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-image-1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4o-audio-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4o-mini-audio-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4o-realtime-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",

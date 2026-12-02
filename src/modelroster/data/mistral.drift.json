@@ -1,18 +1,24 @@
 {
  "provider": "mistral",
  "first_run": false,
- "previous_retrieved_at": "2026-11-29T15:34:15Z",
- "retrieved_at": "2026-11-30T19:14:09Z",
+ "previous_retrieved_at": "2026-11-30T19:14:09Z",
+ "retrieved_at": "2026-12-02T02:31:32Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 63,
-  "current": 63
+  "current": 61
  },
  "added_models": [],
- "removed_models": [],
+ "removed_models": [
+  "glm-5-2",
+  "zai-glm-5-2"
+ ],
  "added_families": [],
- "removed_families": [],
+ "removed_families": [
+  "glm-5-2",
+  "zai-glm-5-2"
+ ],
  "new_snapshots": [],
  "removed_snapshots": [],
  "changed_capabilities": {},
@@ -22,7 +28,6 @@
   "codestral-embed-2505: unrecognised capability key 'embedding' (kept in extra)",
   "codestral-latest: unrecognised capability key 'embedding' (kept in extra)",
   "deepseek-v4-1-flash-1017: unrecognised capability key 'embedding' (kept in extra)",
-  "glm-5-2: unrecognised capability key 'embedding' (kept in extra)",
   "glm-5-latest: unrecognised capability key 'embedding' (kept in extra)",
   "magistral-medium-latest: unrecognised capability key 'embedding' (kept in extra)",
   "magistral-small-latest: unrecognised capability key 'embedding' (kept in extra)",
@@ -76,7 +81,6 @@
   "voxtral-small-transcribe-3: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-small-transcribe-3-0: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-5: unrecognised capability key 'embedding' (kept in extra)",
-  "zai-glm-5-2: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-5-3: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-5-3-flash: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-latest: unrecognised capability key 'embedding' (kept in extra)"

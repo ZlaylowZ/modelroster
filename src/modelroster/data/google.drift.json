@@ -1,8 +1,8 @@
 {
  "provider": "google",
  "first_run": false,
- "previous_retrieved_at": "2026-11-29T15:34:15Z",
- "retrieved_at": "2026-11-30T19:14:08Z",
+ "previous_retrieved_at": "2026-11-30T19:14:08Z",
+ "retrieved_at": "2026-12-02T02:31:32Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
@@ -15,7 +15,85 @@
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
- "changed_capabilities": {},
+ "changed_capabilities": {
+  "models/genie-4": [
+   [
+    "endpoints.batch_embed_contents",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch_generate_content",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.bidi_generate_content",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.count_text_tokens",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.count_tokens",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.create_cached_content",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.create_tuned_model",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.embed_content",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.embed_text",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.generate_answer",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.generate_content",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.generate_text",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.predict",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.predict_long_running",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.stream_generate_content",
+    "false",
+    "unknown"
+   ]
+  ]
+ },
  "warnings": [
   "models/gemini-decision-1: unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')",
   "models/gemini-embedding-001: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
