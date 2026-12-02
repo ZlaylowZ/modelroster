@@ -12,6 +12,14 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.48] — 2026-12-02
+
+Data-only automatic release. Drift since v0.1.47:
+
+- google: 1 record(s) changed
+- mistral: -2 model(s)
+- openai: -3 model(s), 3 record(s) changed, snapshots -3
+
 ## [0.1.47] — 2026-11-30
 
 Data-only automatic release. Drift since v0.1.46:
