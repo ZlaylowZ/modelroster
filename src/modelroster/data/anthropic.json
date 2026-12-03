@@ -2,7 +2,7 @@
  "provider": "anthropic",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-02T02:31:31Z",
+ "retrieved_at": "2026-12-03T07:22:24Z",
  "sources": {
   "listing": "https://api.anthropic.com/v1/models"
  },
@@ -251,7 +251,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -488,7 +488,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -725,7 +725,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -961,7 +961,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1197,7 +1197,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1434,7 +1434,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1671,7 +1671,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1907,7 +1907,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2144,7 +2144,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2381,7 +2381,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2618,7 +2618,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2855,7 +2855,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -3090,7 +3090,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -3321,7 +3321,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-02T02:31:31Z",
+   "retrieved_at": "2026-12-03T07:22:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
