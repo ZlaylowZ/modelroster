@@ -1,8 +1,8 @@
 {
  "provider": "openai",
  "first_run": false,
- "previous_retrieved_at": "2026-12-02T02:31:49Z",
- "retrieved_at": "2026-12-03T07:22:39Z",
+ "previous_retrieved_at": "2026-12-03T07:22:39Z",
+ "retrieved_at": "2026-12-04T14:52:01Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
@@ -15,22 +15,7 @@
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
- "changed_capabilities": {
-  "gpt-live-1": [
-   [
-    "shutdown_date",
-    "unknown",
-    "2027-06-01"
-   ]
-  ],
-  "gpt-realtime-2": [
-   [
-    "shutdown_date",
-    "unknown",
-    "2027-06-01"
-   ]
-  ]
- },
+ "changed_capabilities": {},
  "warnings": [
   "chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
