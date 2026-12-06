@@ -1,8 +1,8 @@
 {
  "provider": "xai",
  "first_run": false,
- "previous_retrieved_at": "2026-12-04T14:52:02Z",
- "retrieved_at": "2026-12-05T15:38:45Z",
+ "previous_retrieved_at": "2026-12-05T15:38:45Z",
+ "retrieved_at": "2026-12-06T15:40:41Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {

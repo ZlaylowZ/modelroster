@@ -2,7 +2,7 @@
  "provider": "nvidia",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-05T15:38:29Z",
+ "retrieved_at": "2026-12-06T15:40:24Z",
  "sources": {
   "listing": "https://integrate.api.nvidia.com/v1/models"
  },
@@ -33,6 +33,7 @@
   "nvidia/nv-embedqa-mistral-7b-v2",
   "nvidia/nvclip",
   "nvidia/riva-translate-4b-instruct-v2",
+  "perplexity-ai/pplx-decider-v1.3",
   "poolside/laguna-xs-2.1",
   "snowflake/arctic-embed-l",
   "stepfun-ai/step-5-preview",
@@ -112,7 +113,7 @@
     "owned_by": "bigcode",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -188,7 +189,7 @@
     "owned_by": "fastino",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -264,7 +265,7 @@
     "owned_by": "google",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -340,7 +341,7 @@
     "owned_by": "google",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -416,7 +417,7 @@
     "owned_by": "minimaxai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -492,7 +493,7 @@
     "owned_by": "mistralai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -568,7 +569,7 @@
     "owned_by": "moonshotai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -644,7 +645,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -720,7 +721,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -796,7 +797,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -872,7 +873,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -948,7 +949,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1024,7 +1025,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1100,7 +1101,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1176,7 +1177,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1252,7 +1253,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1328,7 +1329,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1404,7 +1405,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1480,7 +1481,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1556,7 +1557,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1632,7 +1633,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1708,7 +1709,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1784,7 +1785,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1860,7 +1861,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1936,7 +1937,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2012,7 +2013,83 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": []
+  },
+  "perplexity-ai/pplx-decider-v1.3": {
+   "provider": "nvidia",
+   "model_id": "perplexity-ai/pplx-decider-v1.3",
+   "display_name": null,
+   "description": null,
+   "family": null,
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "unknown",
+   "released": "1993-04-26",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": null,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": null,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {},
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "released": {
+     "section": "api:/models",
+     "evidence": "created timestamp"
+    }
+   },
+   "sources": {
+    "listing": "https://integrate.api.nvidia.com/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 735790403,
+    "owned_by": "perplexity-ai",
+    "object": "model"
+   },
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2088,7 +2165,7 @@
     "owned_by": "poolside",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2164,7 +2241,7 @@
     "owned_by": "snowflake",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2240,7 +2317,7 @@
     "owned_by": "stepfun-ai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2316,7 +2393,7 @@
     "owned_by": "thinkingmachines",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2392,14 +2469,14 @@
     "owned_by": "z-ai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-05T15:38:29Z",
+   "retrieved_at": "2026-12-06T15:40:24Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   }
  },
  "stats": {
-  "api_models": 31,
-  "models": 31
+  "api_models": 32,
+  "models": 32
  },
  "warnings": [],
  "extra": {}
