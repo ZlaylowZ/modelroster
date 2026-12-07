@@ -12,6 +12,13 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.51] — 2026-12-07
+
+Data-only automatic release. Drift since v0.1.50:
+
+- cohere: +2 model(s)
+- inception: +2 model(s)
+
 ## [0.1.50] — 2026-12-06
 
 Data-only automatic release. Drift since v0.1.49:
