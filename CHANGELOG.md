@@ -12,6 +12,12 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.52] — 2026-12-08
+
+Data-only automatic release. Drift since v0.1.51:
+
+- google: +1 model(s)
+
 ## [0.1.51] — 2026-12-07
 
 Data-only automatic release. Drift since v0.1.50:
