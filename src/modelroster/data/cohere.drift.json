@@ -1,23 +1,17 @@
 {
  "provider": "cohere",
  "first_run": false,
- "previous_retrieved_at": "2026-12-06T15:40:24Z",
- "retrieved_at": "2026-12-07T19:34:30Z",
+ "previous_retrieved_at": "2026-12-07T19:34:30Z",
+ "retrieved_at": "2026-12-08T18:27:36Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
-  "previous": 37,
+  "previous": 39,
   "current": 39
  },
- "added_models": [
-  "cohere-transcribe-2.0",
-  "cohere-transcribe-2.0-nano"
- ],
+ "added_models": [],
  "removed_models": [],
- "added_families": [
-  "cohere-transcribe-2.0",
-  "cohere-transcribe-2.0-nano"
- ],
+ "added_families": [],
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],

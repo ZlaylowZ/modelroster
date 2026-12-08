@@ -1,17 +1,21 @@
 {
  "provider": "google",
  "first_run": false,
- "previous_retrieved_at": "2026-12-06T15:40:24Z",
- "retrieved_at": "2026-12-07T19:34:30Z",
+ "previous_retrieved_at": "2026-12-07T19:34:30Z",
+ "retrieved_at": "2026-12-08T18:27:36Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 67,
-  "current": 67
+  "current": 68
  },
- "added_models": [],
+ "added_models": [
+  "models/gemini-nano-banana-3"
+ ],
  "removed_models": [],
- "added_families": [],
+ "added_families": [
+  "models/gemini-nano-banana-3"
+ ],
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
