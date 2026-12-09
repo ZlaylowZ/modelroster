@@ -1,15 +1,17 @@
 {
  "provider": "nvidia",
  "first_run": false,
- "previous_retrieved_at": "2026-12-07T19:34:31Z",
- "retrieved_at": "2026-12-08T18:27:37Z",
+ "previous_retrieved_at": "2026-12-08T18:27:37Z",
+ "retrieved_at": "2026-12-09T20:59:52Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 32,
-  "current": 32
+  "current": 33
  },
- "added_models": [],
+ "added_models": [
+  "thinkingmachines/inkling-2-mini"
+ ],
  "removed_models": [],
  "added_families": [],
  "removed_families": [],

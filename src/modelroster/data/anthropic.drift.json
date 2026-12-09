@@ -1,8 +1,8 @@
 {
  "provider": "anthropic",
  "first_run": false,
- "previous_retrieved_at": "2026-12-07T19:34:30Z",
- "retrieved_at": "2026-12-08T18:27:36Z",
+ "previous_retrieved_at": "2026-12-08T18:27:36Z",
+ "retrieved_at": "2026-12-09T20:59:51Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
@@ -15,49 +15,162 @@
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
- "changed_capabilities": {},
+ "changed_capabilities": {
+  "claude-fable-5": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-fable-5-1": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-fable-5-2": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-haiku-4-5-20251001": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "false"
+   ]
+  ],
+  "claude-haiku-5-5": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-opus-4-5-20251101": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "false"
+   ]
+  ],
+  "claude-opus-4-6": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "false"
+   ]
+  ],
+  "claude-opus-4-7": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "false"
+   ]
+  ],
+  "claude-opus-4-8": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-opus-5": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-opus-5-5": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-sonnet-4-6": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "false"
+   ]
+  ],
+  "claude-sonnet-5": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ],
+  "claude-sonnet-5-5": [
+   [
+    "capabilities.extra.async_tools",
+    "unknown",
+    "true"
+   ]
+  ]
+ },
  "warnings": [
   "claude-fable-5-2: unrecognised thinking type 'disabled'",
   "claude-fable-5-2: unrecognised thinking type 'between_tools'",
+  "claude-fable-5-2: unrecognised capability block 'async_tools'",
   "claude-fable-5-2: unrecognised capability block 'server_tools'",
   "claude-haiku-5-5: unrecognised thinking type 'disabled'",
   "claude-haiku-5-5: unrecognised thinking type 'between_tools'",
+  "claude-haiku-5-5: unrecognised capability block 'async_tools'",
   "claude-haiku-5-5: unrecognised capability block 'server_tools'",
   "claude-sonnet-5-5: unrecognised thinking type 'disabled'",
   "claude-sonnet-5-5: unrecognised thinking type 'between_tools'",
+  "claude-sonnet-5-5: unrecognised capability block 'async_tools'",
   "claude-sonnet-5-5: unrecognised capability block 'server_tools'",
   "claude-opus-5-5: unrecognised thinking type 'disabled'",
   "claude-opus-5-5: unrecognised thinking type 'between_tools'",
+  "claude-opus-5-5: unrecognised capability block 'async_tools'",
   "claude-opus-5-5: unrecognised capability block 'server_tools'",
   "claude-fable-5-1: unrecognised thinking type 'disabled'",
   "claude-fable-5-1: unrecognised thinking type 'between_tools'",
+  "claude-fable-5-1: unrecognised capability block 'async_tools'",
   "claude-fable-5-1: unrecognised capability block 'server_tools'",
   "claude-opus-5: unrecognised thinking type 'disabled'",
   "claude-opus-5: unrecognised thinking type 'between_tools'",
+  "claude-opus-5: unrecognised capability block 'async_tools'",
   "claude-opus-5: unrecognised capability block 'server_tools'",
   "claude-sonnet-5: unrecognised thinking type 'disabled'",
   "claude-sonnet-5: unrecognised thinking type 'between_tools'",
+  "claude-sonnet-5: unrecognised capability block 'async_tools'",
   "claude-sonnet-5: unrecognised capability block 'server_tools'",
   "claude-fable-5: unrecognised thinking type 'disabled'",
   "claude-fable-5: unrecognised thinking type 'between_tools'",
+  "claude-fable-5: unrecognised capability block 'async_tools'",
   "claude-fable-5: unrecognised capability block 'server_tools'",
   "claude-opus-4-8: unrecognised thinking type 'disabled'",
   "claude-opus-4-8: unrecognised thinking type 'between_tools'",
+  "claude-opus-4-8: unrecognised capability block 'async_tools'",
   "claude-opus-4-8: unrecognised capability block 'server_tools'",
   "claude-opus-4-7: unrecognised thinking type 'disabled'",
   "claude-opus-4-7: unrecognised thinking type 'between_tools'",
+  "claude-opus-4-7: unrecognised capability block 'async_tools'",
   "claude-opus-4-7: unrecognised capability block 'server_tools'",
   "claude-sonnet-4-6: unrecognised thinking type 'disabled'",
   "claude-sonnet-4-6: unrecognised thinking type 'between_tools'",
+  "claude-sonnet-4-6: unrecognised capability block 'async_tools'",
   "claude-sonnet-4-6: unrecognised capability block 'server_tools'",
   "claude-opus-4-6: unrecognised thinking type 'disabled'",
   "claude-opus-4-6: unrecognised thinking type 'between_tools'",
+  "claude-opus-4-6: unrecognised capability block 'async_tools'",
   "claude-opus-4-6: unrecognised capability block 'server_tools'",
   "claude-opus-4-5-20251101: unrecognised thinking type 'disabled'",
   "claude-opus-4-5-20251101: unrecognised thinking type 'between_tools'",
+  "claude-opus-4-5-20251101: unrecognised capability block 'async_tools'",
   "claude-opus-4-5-20251101: unrecognised capability block 'server_tools'",
   "claude-haiku-4-5-20251001: unrecognised thinking type 'disabled'",
   "claude-haiku-4-5-20251001: unrecognised thinking type 'between_tools'",
+  "claude-haiku-4-5-20251001: unrecognised capability block 'async_tools'",
   "claude-haiku-4-5-20251001: unrecognised capability block 'server_tools'"
  ]
 }

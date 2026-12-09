@@ -1,8 +1,8 @@
 {
  "provider": "mistral",
  "first_run": false,
- "previous_retrieved_at": "2026-12-07T19:34:31Z",
- "retrieved_at": "2026-12-08T18:27:37Z",
+ "previous_retrieved_at": "2026-12-08T18:27:37Z",
+ "retrieved_at": "2026-12-09T20:59:52Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
@@ -15,7 +15,92 @@
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
- "changed_capabilities": {},
+ "changed_capabilities": {
+  "voxtral-mini-2602": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ],
+  "voxtral-mini-latest": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ],
+  "voxtral-mini-realtime-2602": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ],
+  "voxtral-mini-realtime-latest": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ],
+  "voxtral-mini-transcribe-realtime-2602": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ],
+  "voxtral-mini-tts-2603": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ],
+  "voxtral-mini-tts-latest": [
+   [
+    "deprecated",
+    "false",
+    "true"
+   ],
+   [
+    "shutdown_date",
+    "unknown",
+    "2027-02-28"
+   ]
+  ]
+ },
  "warnings": [
   "codestral-2508: unrecognised capability key 'embedding' (kept in extra)",
   "codestral-embed: unrecognised capability key 'embedding' (kept in extra)",
