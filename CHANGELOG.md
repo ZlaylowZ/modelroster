@@ -12,6 +12,15 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.53] — 2026-12-09
+
+Data-only automatic release. Drift since v0.1.52:
+
+- anthropic: 14 record(s) changed
+- inception: -2 model(s)
+- mistral: 7 record(s) changed
+- nvidia: +1 model(s)
+
 ## [0.1.52] — 2026-12-08
 
 Data-only automatic release. Drift since v0.1.51:
