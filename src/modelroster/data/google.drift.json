@@ -1,17 +1,23 @@
 {
  "provider": "google",
  "first_run": false,
- "previous_retrieved_at": "2026-12-08T18:27:36Z",
- "retrieved_at": "2026-12-09T20:59:51Z",
+ "previous_retrieved_at": "2026-12-09T20:59:51Z",
+ "retrieved_at": "2026-12-10T22:45:36Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 68,
-  "current": 68
+  "current": 70
  },
- "added_models": [],
+ "added_models": [
+  "models/gemini-transcribe-1",
+  "models/gemini-transcribe-live-1"
+ ],
  "removed_models": [],
- "added_families": [],
+ "added_families": [
+  "models/gemini-transcribe-1",
+  "models/gemini-transcribe-live-1"
+ ],
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
