@@ -2,7 +2,7 @@
  "provider": "openai",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-10T22:45:51Z",
+ "retrieved_at": "2026-12-11T23:31:55Z",
  "sources": {
   "listing": "https://api.openai.com/v1/models",
   "documentation_catalog": "https://developers.openai.com/api/docs/models.md"
@@ -26,14 +26,6 @@
   "gpt-4o-mini-tts-2025-12-15",
   "gpt-4o-transcribe",
   "gpt-4o-transcribe-diarize",
-  "gpt-5",
-  "gpt-5-2025-08-07",
-  "gpt-5-mini",
-  "gpt-5-mini-2025-08-07",
-  "gpt-5-nano",
-  "gpt-5-nano-2025-08-07",
-  "gpt-5-pro",
-  "gpt-5-pro-2025-10-06",
   "gpt-5-search-api",
   "gpt-5-search-api-2025-10-14",
   "gpt-5.1",
@@ -61,14 +53,18 @@
   "gpt-6-astra",
   "gpt-6-astra-healthcare",
   "gpt-6-luna",
+  "gpt-6-luna-healthcare",
   "gpt-6-sol",
   "gpt-6.1-sol",
   "gpt-6.1-sol-healthcare",
   "gpt-6.1-terra",
+  "gpt-6.1-terra-healthcare",
   "gpt-6.2-astra",
   "gpt-6.2-astra-healthcare",
   "gpt-6.2-sol",
   "gpt-6.2-sol-healthcare",
+  "gpt-6.3-astra",
+  "gpt-6.3-astra-healthcare",
   "gpt-audio",
   "gpt-audio-1.5",
   "gpt-audio-2025-08-28",
@@ -96,8 +92,6 @@
   "gpt-realtime-translate",
   "gpt-realtime-whisper",
   "gpt-transcribe",
-  "o3",
-  "o3-2025-04-16",
   "omni-moderation-2024-09-26",
   "omni-moderation-latest",
   "text-embedding-3-large",
@@ -428,7 +422,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -759,7 +753,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -1095,7 +1089,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -1426,7 +1420,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -1762,7 +1756,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -2097,7 +2091,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -2437,7 +2431,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -2777,7 +2771,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -3108,7 +3102,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -3444,7 +3438,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -3735,7 +3729,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4031,7 +4025,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4327,7 +4321,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4616,7 +4610,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4910,7 +4904,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5204,7 +5198,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5498,7 +5492,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5792,2709 +5786,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5": {
-   "provider": "openai",
-   "model_id": "gpt-5",
-   "display_name": "GPT-5",
-   "description": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
-   "family": "gpt-5",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-2025-08-07"
-   ],
-   "default_snapshot": "gpt-5-2025-08-07",
-   "routes_to": null,
-   "relationship": "canonical",
-   "released": "2025-08-05",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": 272000,
-   "max_output_tokens": 128000,
-   "knowledge_cutoff": "2024-09-30",
-   "knowledge_cutoff_raw": "Sep 30, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": [
-     "minimal",
-     "low",
-     "medium",
-     "high"
-    ],
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": true,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": true,
-     "features.file_search": true,
-     "features.web_search": true,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": true,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 1.25,
-    "output": 10.0,
-    "cached_input": 0.125,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "reasoning.efforts": {
-     "section": "header",
-     "evidence": "Reasoning.effort supports sentence"
-    },
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_input_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "reasoning_efforts": {
-     "section": "header",
-     "evidence": "Reasoning.effort supports sentence"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-2025-08-07": "deprecated"
-    },
-    "created": 1754425777,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-2025-08-07": {
-   "provider": "openai",
-   "model_id": "gpt-5-2025-08-07",
-   "display_name": "GPT-5",
-   "description": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
-   "family": "gpt-5",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-2025-08-07"
-   ],
-   "default_snapshot": "gpt-5-2025-08-07",
-   "routes_to": null,
-   "relationship": "snapshot",
-   "released": "2025-08-01",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": 272000,
-   "max_output_tokens": 128000,
-   "knowledge_cutoff": "2024-09-30",
-   "knowledge_cutoff_raw": "Sep 30, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": [
-     "minimal",
-     "low",
-     "medium",
-     "high"
-    ],
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": true,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": true,
-     "features.file_search": true,
-     "features.web_search": true,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": true,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 1.25,
-    "output": 10.0,
-    "cached_input": 0.125,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "reasoning.efforts": {
-     "section": "header",
-     "evidence": "Reasoning.effort supports sentence"
-    },
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_input_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "reasoning_efforts": {
-     "section": "header",
-     "evidence": "Reasoning.effort supports sentence"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "deprecated": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation",
-     "status": "deprecated"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-2025-08-07": "deprecated"
-    },
-    "created": 1754075360,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-mini": {
-   "provider": "openai",
-   "model_id": "gpt-5-mini",
-   "display_name": "GPT-5 mini",
-   "description": "Strong intelligence for cost sensitive, low latency, high volume workloads",
-   "family": "gpt-5-mini",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-mini-2025-08-07"
-   ],
-   "default_snapshot": "gpt-5-mini-2025-08-07",
-   "routes_to": null,
-   "relationship": "canonical",
-   "released": "2025-08-05",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": 272000,
-   "max_output_tokens": 128000,
-   "knowledge_cutoff": "2024-05-31",
-   "knowledge_cutoff_raw": "May 31, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": false,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": false,
-     "features.file_search": true,
-     "features.web_search": true,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": false,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 0.25,
-    "output": 2.0,
-    "cached_input": 0.025,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_input_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "absent_from_list"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5-mini.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-mini-2025-08-07": "deprecated"
-    },
-    "created": 1754425928,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-mini-2025-08-07": {
-   "provider": "openai",
-   "model_id": "gpt-5-mini-2025-08-07",
-   "display_name": "GPT-5 mini",
-   "description": "Strong intelligence for cost sensitive, low latency, high volume workloads",
-   "family": "gpt-5-mini",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-mini-2025-08-07"
-   ],
-   "default_snapshot": "gpt-5-mini-2025-08-07",
-   "routes_to": null,
-   "relationship": "snapshot",
-   "released": "2025-08-05",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": 272000,
-   "max_output_tokens": 128000,
-   "knowledge_cutoff": "2024-05-31",
-   "knowledge_cutoff_raw": "May 31, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": false,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": false,
-     "features.file_search": true,
-     "features.web_search": true,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": false,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 0.25,
-    "output": 2.0,
-    "cached_input": 0.025,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_input_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "absent_from_list"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "deprecated": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation",
-     "status": "deprecated"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5-mini.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-mini-2025-08-07": "deprecated"
-    },
-    "created": 1754425867,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-nano": {
-   "provider": "openai",
-   "model_id": "gpt-5-nano",
-   "display_name": "GPT-5 nano",
-   "description": "Fastest, most cost-efficient version of GPT-5",
-   "family": "gpt-5-nano",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-nano-2025-08-07"
-   ],
-   "default_snapshot": "gpt-5-nano-2025-08-07",
-   "routes_to": null,
-   "relationship": "canonical",
-   "released": "2025-08-05",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": 272000,
-   "max_output_tokens": 128000,
-   "knowledge_cutoff": "2024-05-31",
-   "knowledge_cutoff_raw": "May 31, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": true,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": true,
-     "features.file_search": true,
-     "features.web_search": false,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": false,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 0.05,
-    "output": 0.4,
-    "cached_input": 0.005,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_input_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5-nano.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-nano-2025-08-07": "deprecated"
-    },
-    "created": 1754426384,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-nano-2025-08-07": {
-   "provider": "openai",
-   "model_id": "gpt-5-nano-2025-08-07",
-   "display_name": "GPT-5 nano",
-   "description": "Fastest, most cost-efficient version of GPT-5",
-   "family": "gpt-5-nano",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-nano-2025-08-07"
-   ],
-   "default_snapshot": "gpt-5-nano-2025-08-07",
-   "routes_to": null,
-   "relationship": "snapshot",
-   "released": "2025-08-05",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": 272000,
-   "max_output_tokens": 128000,
-   "knowledge_cutoff": "2024-05-31",
-   "knowledge_cutoff_raw": "May 31, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": true,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": true,
-     "features.file_search": true,
-     "features.web_search": false,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": false,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 0.05,
-    "output": 0.4,
-    "cached_input": 0.005,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_input_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "deprecated": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation",
-     "status": "deprecated"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5-nano.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-nano-2025-08-07": "deprecated"
-    },
-    "created": 1754426303,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-pro": {
-   "provider": "openai",
-   "model_id": "gpt-5-pro",
-   "display_name": "GPT-5 pro",
-   "description": "Version of GPT-5 that produces smarter and more precise responses",
-   "family": "gpt-5-pro",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-pro-2025-10-06"
-   ],
-   "default_snapshot": "gpt-5-pro-2025-10-06",
-   "routes_to": null,
-   "relationship": "canonical",
-   "released": "2025-10-03",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": null,
-   "max_output_tokens": 272000,
-   "knowledge_cutoff": "2024-09-30",
-   "knowledge_cutoff_raw": "Sep 30, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": false,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": false,
-     "features.file_search": true,
-     "features.web_search": true,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": false,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": false,
-    "image_generation": true,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 15.0,
-    "output": 120.0,
-    "cached_input": null,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "absent_from_list"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5-pro.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Not supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-pro-2025-10-06": "deprecated"
-    },
-    "created": 1759469822,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "gpt-5-pro-2025-10-06": {
-   "provider": "openai",
-   "model_id": "gpt-5-pro-2025-10-06",
-   "display_name": "GPT-5 pro",
-   "description": "Version of GPT-5 that produces smarter and more precise responses",
-   "family": "gpt-5-pro",
-   "aliases": [],
-   "snapshots": [
-    "gpt-5-pro-2025-10-06"
-   ],
-   "default_snapshot": "gpt-5-pro-2025-10-06",
-   "routes_to": null,
-   "relationship": "snapshot",
-   "released": "2025-10-03",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 400000,
-   "max_input_tokens": null,
-   "max_output_tokens": 272000,
-   "knowledge_cutoff": "2024-09-30",
-   "knowledge_cutoff_raw": "Sep 30, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": false,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": false,
-     "features.file_search": true,
-     "features.web_search": true,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": false,
-     "features.stored_completions": false,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": false,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": false,
-    "image_generation": true,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 15.0,
-    "output": 120.0,
-    "cached_input": null,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "absent_from_list"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "deprecated": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation",
-     "status": "deprecated"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/gpt-5-pro.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Not supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "gpt-5-pro-2025-10-06": "deprecated"
-    },
-    "created": 1759469707,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -8567,7 +5859,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -8640,7 +5932,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -8982,7 +6274,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -9329,7 +6621,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -9661,7 +6953,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -9993,7 +7285,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -10311,7 +7603,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -10629,7 +7921,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -10967,7 +8259,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -11299,7 +8591,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -11631,7 +8923,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -11967,7 +9259,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -12303,7 +9595,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -12650,7 +9942,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13002,7 +10294,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13332,7 +10624,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13662,7 +10954,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13994,7 +11286,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -14326,7 +11618,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -14656,7 +11948,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -14986,7 +12278,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -15323,7 +12615,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -15669,7 +12961,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -16006,7 +13298,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -16328,7 +13620,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -16401,7 +13693,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -16723,10 +14015,83 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
+   ]
+  },
+  "gpt-6-luna-healthcare": {
+   "provider": "openai",
+   "model_id": "gpt-6-luna-healthcare",
+   "display_name": null,
+   "description": null,
+   "family": null,
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "unknown",
+   "released": "2026-11-19",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": null,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": null,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {},
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {},
+   "sources": {
+    "listing": "https://api.openai.com/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1795119471,
+    "owned_by": "system",
+    "shutdown_date": null
+   },
+   "retrieved_at": "2026-12-11T23:31:54Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "No official model documentation record matched this API model ID."
    ]
   },
   "gpt-6-sol": {
@@ -17045,7 +14410,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -17367,7 +14732,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
@@ -17441,7 +14806,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -17763,18 +15128,91 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
    ]
   },
+  "gpt-6.1-terra-healthcare": {
+   "provider": "openai",
+   "model_id": "gpt-6.1-terra-healthcare",
+   "display_name": null,
+   "description": null,
+   "family": null,
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "unknown",
+   "released": "2026-11-19",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": null,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": null,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {},
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {},
+   "sources": {
+    "listing": "https://api.openai.com/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1795119466,
+    "owned_by": "system",
+    "shutdown_date": null
+   },
+   "retrieved_at": "2026-12-11T23:31:54Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "No official model documentation record matched this API model ID."
+   ]
+  },
   "gpt-6.2-astra": {
    "provider": "openai",
    "model_id": "gpt-6.2-astra",
    "display_name": "GPT-6.2 Astra",
-   "description": "Our most capable model for your hardest projects, from start to finish.",
+   "description": "A reasoning model for coding, computer use, and document editing.",
    "family": "gpt-6.2-astra",
    "aliases": [],
    "snapshots": [],
@@ -18038,7 +15476,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'"
@@ -18111,7 +15549,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -18385,7 +15823,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'"
@@ -18458,7 +15896,355 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "No official model documentation record matched this API model ID."
+   ]
+  },
+  "gpt-6.3-astra": {
+   "provider": "openai",
+   "model_id": "gpt-6.3-astra",
+   "display_name": "GPT-6.3 Astra",
+   "description": "Our flagship model for your hardest projects",
+   "family": "gpt-6.3-astra",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-06",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": 1050000,
+   "max_input_tokens": 922000,
+   "max_output_tokens": 128000,
+   "knowledge_cutoff": "2026-05-18",
+   "knowledge_cutoff_raw": "May 18, 2026",
+   "modalities": {
+    "text": {
+     "input": true,
+     "output": true
+    },
+    "image": {
+     "input": true,
+     "output": false
+    },
+    "audio": {
+     "input": true,
+     "output": false
+    },
+    "video": {
+     "input": false,
+     "output": false
+    }
+   },
+   "capabilities": {
+    "reasoning": true,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": true,
+    "structured_outputs": true,
+    "streaming": true,
+    "prompt_caching": true,
+    "fine_tuning": false,
+    "batch": true,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {
+     "features.function_calling": true,
+     "features.streaming": true,
+     "features.image_input": true,
+     "features.structured_outputs": true,
+     "features.prompt_caching": true,
+     "features.file_search": true,
+     "features.web_search": true,
+     "features.file_uploads": false,
+     "features.fine_tuning": false,
+     "features.evals": false,
+     "features.stored_completions": false,
+     "features.predicted_outputs": false,
+     "features.inpainting": false,
+     "features.mcp": false,
+     "features.image_generation": false,
+     "features.system_messages": false
+    }
+   },
+   "endpoints": {
+    "chat_completions": true,
+    "responses": true,
+    "realtime": false,
+    "assistants": false,
+    "batch": true,
+    "fine_tuning": false,
+    "image_generation": false,
+    "videos": false,
+    "image_edit": false,
+    "speech_generation": false,
+    "transcription": false,
+    "translation": false
+   },
+   "builtin_tools": {
+    "web_search": true,
+    "mcp": true,
+    "function_calling": false,
+    "file_search": true,
+    "code_interpreter": true,
+    "image_generation": true,
+    "hosted_shell": true,
+    "skills": true,
+    "apply_patch": true,
+    "tool_search": true,
+    "computer_use": true,
+    "video_read": true
+   },
+   "pricing": {
+    "input": 8.0,
+    "output": 40.0,
+    "cached_input": 0.4,
+    "currency": "USD",
+    "per": "1M tokens"
+   },
+   "tier": "verified",
+   "provenance": {
+    "context_window": {
+     "section": "Model details",
+     "evidence": "bullet"
+    },
+    "max_input_tokens": {
+     "section": "Model details",
+     "evidence": "bullet"
+    },
+    "max_output_tokens": {
+     "section": "Model details",
+     "evidence": "bullet"
+    },
+    "knowledge_cutoff": {
+     "section": "Model details",
+     "evidence": "bullet"
+    },
+    "reasoning.supported": {
+     "section": "Model details",
+     "evidence": "Reasoning token support bullet"
+    },
+    "endpoints.chat_completions": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/chat/completions"
+    },
+    "endpoints.responses": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/responses"
+    },
+    "endpoints.realtime": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/realtime"
+    },
+    "endpoints.assistants": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/assistants"
+    },
+    "endpoints.batch": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/batch"
+    },
+    "endpoints.fine_tuning": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/fine-tuning"
+    },
+    "endpoints.image_generation": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/images/generations"
+    },
+    "endpoints.videos": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/videos"
+    },
+    "endpoints.image_edit": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/images/edits"
+    },
+    "endpoints.speech_generation": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/audio/speech"
+    },
+    "endpoints.transcription": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/audio/transcriptions"
+    },
+    "endpoints.translation": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/audio/translations"
+    },
+    "modalities.input": {
+     "section": "Model details",
+     "evidence": "Input modalities bullet"
+    },
+    "modalities.output": {
+     "section": "Model details",
+     "evidence": "Output modalities bullet"
+    },
+    "function_calling": {
+     "section": "Supported features",
+     "evidence": "listed"
+    },
+    "structured_outputs": {
+     "section": "Supported features",
+     "evidence": "listed"
+    },
+    "streaming": {
+     "section": "Supported features",
+     "evidence": "listed"
+    },
+    "prompt_caching": {
+     "section": "Supported features",
+     "evidence": "listed"
+    },
+    "features": {
+     "section": "Supported features",
+     "evidence": "positive list"
+    },
+    "fine_tuning": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/fine-tuning"
+    },
+    "tools": {
+     "section": "Supported tools",
+     "evidence": "positive list"
+    },
+    "pricing": {
+     "section": "Pricing",
+     "evidence": "Text tokens table"
+    },
+    "tool_calling": {
+     "section": "Supported features",
+     "evidence": "listed"
+    },
+    "reasoning": {
+     "section": "Model details",
+     "evidence": "Reasoning token support bullet"
+    },
+    "batch": {
+     "section": "Endpoints",
+     "evidence": "table row",
+     "route": "v1/batch"
+    },
+    "released": {
+     "section": "api:/v1/models",
+     "evidence": "created timestamp"
+    }
+   },
+   "sources": {
+    "listing": "https://api.openai.com/v1/models",
+    "documentation": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+   },
+   "raw": {
+    "endpoints_raw": {
+     "v1/chat/completions": "Supported",
+     "v1/responses": "Supported",
+     "v1/realtime": "Not supported",
+     "v1/assistants": "Not supported",
+     "v1/batch": "Supported",
+     "v1/fine-tuning": "Not supported",
+     "v1/images/generations": "Not supported",
+     "v1/videos": "Not supported",
+     "v1/images/edits": "Not supported",
+     "v1/audio/speech": "Not supported",
+     "v1/audio/transcriptions": "Not supported",
+     "v1/audio/translations": "Not supported"
+    },
+    "created": 1796595975,
+    "owned_by": "system",
+    "shutdown_date": null
+   },
+   "retrieved_at": "2026-12-11T23:31:54Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised tool key 'video_read' (kept)"
+   ]
+  },
+  "gpt-6.3-astra-healthcare": {
+   "provider": "openai",
+   "model_id": "gpt-6.3-astra-healthcare",
+   "display_name": null,
+   "description": null,
+   "family": null,
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "unknown",
+   "released": "2026-12-05",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": null,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": null,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {},
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {},
+   "sources": {
+    "listing": "https://api.openai.com/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1796440342,
+    "owned_by": "system",
+    "shutdown_date": null
+   },
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -18777,7 +16563,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19085,7 +16871,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19409,7 +17195,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19742,7 +17528,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -20080,7 +17866,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -20377,7 +18163,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-10"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -20679,7 +18465,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-10"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -20976,7 +18762,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -21273,7 +19059,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -21570,7 +19356,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -21867,7 +19653,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22143,7 +19929,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22419,7 +20205,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22725,7 +20511,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-06-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: image, video'",
@@ -23012,7 +20798,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -23298,7 +21084,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -23617,7 +21403,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -23925,7 +21711,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -24247,7 +22033,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-06-01"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -24553,7 +22339,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -24859,7 +22645,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25183,7 +22969,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25504,7 +23290,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25830,7 +23616,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -26128,7 +23914,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -26426,7 +24212,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -26712,670 +24498,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "o3": {
-   "provider": "openai",
-   "model_id": "o3",
-   "display_name": "o3",
-   "description": "Reasoning model for complex tasks, succeeded by GPT-5",
-   "family": "o3",
-   "aliases": [],
-   "snapshots": [
-    "o3-2025-04-16"
-   ],
-   "default_snapshot": "o3-2025-04-16",
-   "routes_to": null,
-   "relationship": "canonical",
-   "released": "2025-04-09",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 200000,
-   "max_input_tokens": null,
-   "max_output_tokens": 100000,
-   "knowledge_cutoff": "2024-06-01",
-   "knowledge_cutoff_raw": "Jun 01, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": true,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": true,
-     "features.file_search": true,
-     "features.web_search": false,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": true,
-     "features.stored_completions": true,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": true,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 2.0,
-    "output": 8.0,
-    "cached_input": 0.5,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/o3.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "o3-2025-04-16": "deprecated"
-    },
-    "created": 1744225308,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
-   ]
-  },
-  "o3-2025-04-16": {
-   "provider": "openai",
-   "model_id": "o3-2025-04-16",
-   "display_name": "o3",
-   "description": "Reasoning model for complex tasks, succeeded by GPT-5",
-   "family": "o3",
-   "aliases": [],
-   "snapshots": [
-    "o3-2025-04-16"
-   ],
-   "default_snapshot": "o3-2025-04-16",
-   "routes_to": null,
-   "relationship": "snapshot",
-   "released": "2025-04-08",
-   "deprecated": true,
-   "shutdown_date": "2026-12-11",
-   "context_window": 200000,
-   "max_input_tokens": null,
-   "max_output_tokens": 100000,
-   "knowledge_cutoff": "2024-06-01",
-   "knowledge_cutoff_raw": "Jun 01, 2024",
-   "modalities": {
-    "text": {
-     "input": true,
-     "output": true
-    },
-    "image": {
-     "input": true,
-     "output": false
-    },
-    "audio": {
-     "input": false,
-     "output": false
-    },
-    "video": {
-     "input": false,
-     "output": false
-    }
-   },
-   "capabilities": {
-    "reasoning": true,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": true,
-    "structured_outputs": true,
-    "streaming": true,
-    "prompt_caching": true,
-    "fine_tuning": false,
-    "batch": true,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {
-     "features.function_calling": true,
-     "features.streaming": true,
-     "features.image_input": true,
-     "features.structured_outputs": true,
-     "features.prompt_caching": true,
-     "features.file_search": true,
-     "features.web_search": false,
-     "features.file_uploads": true,
-     "features.fine_tuning": false,
-     "features.evals": true,
-     "features.stored_completions": true,
-     "features.predicted_outputs": false,
-     "features.inpainting": false,
-     "features.mcp": false,
-     "features.image_generation": false,
-     "features.system_messages": false
-    }
-   },
-   "endpoints": {
-    "v1_live_sessions": false,
-    "chat_completions": true,
-    "responses": true,
-    "realtime": false,
-    "realtime_translation": false,
-    "realtime_transcription": false,
-    "assistants": false,
-    "batch": true,
-    "fine_tuning": false,
-    "embeddings": false,
-    "image_generation": false,
-    "videos": false,
-    "image_edit": false,
-    "speech_generation": false,
-    "transcription": false,
-    "translation": false,
-    "moderation": false,
-    "completions_legacy": false
-   },
-   "builtin_tools": {
-    "web_search": true,
-    "mcp": true,
-    "function_calling": true,
-    "file_search": true,
-    "code_interpreter": true,
-    "image_generation": true,
-    "hosted_shell": false,
-    "skills": false,
-    "apply_patch": false,
-    "tool_search": false,
-    "computer_use": false
-   },
-   "pricing": {
-    "input": 2.0,
-    "output": 8.0,
-    "cached_input": 0.5,
-    "currency": "USD",
-    "per": "1M tokens"
-   },
-   "tier": "verified",
-   "provenance": {
-    "context_window": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "max_output_tokens": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "knowledge_cutoff": {
-     "section": "Model details",
-     "evidence": "bullet"
-    },
-    "reasoning.supported": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "endpoints.v1_live_sessions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/live/sessions"
-    },
-    "endpoints.chat_completions": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/chat/completions"
-    },
-    "endpoints.responses": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/responses"
-    },
-    "endpoints.realtime": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime"
-    },
-    "endpoints.realtime_translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/translations"
-    },
-    "endpoints.realtime_transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/realtime/transcription_sessions"
-    },
-    "endpoints.assistants": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/assistants"
-    },
-    "endpoints.batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "endpoints.fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "endpoints.embeddings": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/embeddings"
-    },
-    "endpoints.image_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/generations"
-    },
-    "endpoints.videos": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/videos"
-    },
-    "endpoints.image_edit": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/images/edits"
-    },
-    "endpoints.speech_generation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/speech"
-    },
-    "endpoints.transcription": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/transcriptions"
-    },
-    "endpoints.translation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/audio/translations"
-    },
-    "endpoints.moderation": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/moderations"
-    },
-    "endpoints.completions_legacy": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/completions"
-    },
-    "modalities.input": {
-     "section": "Model details",
-     "evidence": "Input modalities bullet"
-    },
-    "modalities.output": {
-     "section": "Model details",
-     "evidence": "Output modalities bullet"
-    },
-    "function_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "structured_outputs": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "streaming": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "prompt_caching": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "features": {
-     "section": "Supported features",
-     "evidence": "positive list"
-    },
-    "fine_tuning": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/fine-tuning"
-    },
-    "tools": {
-     "section": "Supported tools",
-     "evidence": "positive list"
-    },
-    "pricing": {
-     "section": "Pricing",
-     "evidence": "Text tokens table"
-    },
-    "snapshots": {
-     "section": "Snapshots",
-     "evidence": "bullet list"
-    },
-    "snapshot_status": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation"
-    },
-    "tool_calling": {
-     "section": "Supported features",
-     "evidence": "listed"
-    },
-    "reasoning": {
-     "section": "Model details",
-     "evidence": "Reasoning token support bullet"
-    },
-    "batch": {
-     "section": "Endpoints",
-     "evidence": "table row",
-     "route": "v1/batch"
-    },
-    "deprecated": {
-     "section": "Snapshots",
-     "evidence": "bullet annotation",
-     "status": "deprecated"
-    },
-    "released": {
-     "section": "api:/v1/models",
-     "evidence": "created timestamp"
-    },
-    "shutdown_date": {
-     "section": "api:/v1/models",
-     "evidence": "shutdown_date field"
-    }
-   },
-   "sources": {
-    "listing": "https://api.openai.com/v1/models",
-    "documentation": "https://developers.openai.com/api/docs/models/o3.md"
-   },
-   "raw": {
-    "endpoints_raw": {
-     "v1/live/sessions": "Not supported",
-     "v1/chat/completions": "Supported",
-     "v1/responses": "Supported",
-     "v1/realtime": "Not supported",
-     "v1/realtime/translations": "Not supported",
-     "v1/realtime/transcription_sessions": "Not supported",
-     "v1/assistants": "Not supported",
-     "v1/batch": "Supported",
-     "v1/fine-tuning": "Not supported",
-     "v1/embeddings": "Not supported",
-     "v1/images/generations": "Not supported",
-     "v1/videos": "Not supported",
-     "v1/images/edits": "Not supported",
-     "v1/audio/speech": "Not supported",
-     "v1/audio/transcriptions": "Not supported",
-     "v1/audio/translations": "Not supported",
-     "v1/moderations": "Not supported",
-     "v1/completions": "Not supported"
-    },
-    "snapshot_status": {
-     "o3-2025-04-16": "deprecated"
-    },
-    "created": 1744133301,
-    "owned_by": "system",
-    "shutdown_date": "2026-12-11"
-   },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -27661,7 +24784,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -27947,7 +25070,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -28213,7 +25336,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -28479,7 +25602,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -28745,7 +25868,7 @@
     "owned_by": "openai-internal",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -29027,7 +26150,7 @@
     "owned_by": "openai-internal",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -29100,7 +26223,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -29382,7 +26505,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -29455,7 +26578,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -29737,7 +26860,7 @@
     "owned_by": "openai-internal",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-10T22:45:50Z",
+   "retrieved_at": "2026-12-11T23:31:54Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -29745,13 +26868,13 @@
   }
  },
  "stats": {
-  "api_models": 100,
-  "documented_model_families": 108,
-  "matched_api_models": 92,
-  "unmatched_api_models": 8,
-  "pages_discovered": 108,
+  "api_models": 94,
+  "documented_model_families": 109,
+  "matched_api_models": 83,
+  "unmatched_api_models": 11,
+  "pages_discovered": 109,
   "page_failures": 0,
-  "models": 100
+  "models": 94
  },
  "warnings": [
   "chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -29772,14 +26895,6 @@
   "gpt-4o-mini-tts-2025-12-15: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4o-transcribe: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-4o-transcribe-diarize: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-2025-08-07: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-mini-2025-08-07: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-nano: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-nano-2025-08-07: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "gpt-5-pro-2025-10-06: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-5-search-api: No official model documentation record matched this API model ID.",
   "gpt-5-search-api-2025-10-14: No official model documentation record matched this API model ID.",
   "gpt-5.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -29807,16 +26922,20 @@
   "gpt-6-astra: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-6-astra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6-luna: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6-luna-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6-sol: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-6.1-sol: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
   "gpt-6.1-sol: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-6.1-sol-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6.1-terra: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
   "gpt-6.1-terra: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6.1-terra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6.2-astra: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
   "gpt-6.2-astra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6.2-sol: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
   "gpt-6.2-sol-healthcare: No official model documentation record matched this API model ID.",
+  "gpt-6.3-astra: unrecognised tool key 'video_read' (kept)",
+  "gpt-6.3-astra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-audio: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-audio-1.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-audio-2025-08-28: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -29845,8 +26964,6 @@
   "gpt-realtime-translate: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-realtime-whisper: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-transcribe: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "o3: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
-  "o3-2025-04-16: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "omni-moderation-2024-09-26: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "omni-moderation-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "text-embedding-3-large: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -29860,7 +26977,7 @@
   "id 'gpt-5.6-cyber' claimed by gpt-5.6-cyber, gpt-daybreak-red-latest; resolved to 'gpt-5.6-cyber'",
   "id 'gpt-5.6-sol' claimed by gpt-5.6-sol, gpt-daybreak-blue-latest; resolved to 'gpt-5.6-sol'",
   "id 'text-moderation-007' claimed by text-moderation-latest, text-moderation-stable; resolved to 'text-moderation-latest'",
-  "8 API model id(s) have no documentation record: gpt-5-search-api, gpt-5-search-api-2025-10-14, gpt-6-astra-healthcare, gpt-6.1-sol-healthcare, gpt-6.2-astra-healthcare, gpt-6.2-sol-healthcare, tts-1-1106, tts-1-hd-1106",
+  "11 API model id(s) have no documentation record: gpt-5-search-api, gpt-5-search-api-2025-10-14, gpt-6-astra-healthcare, gpt-6-luna-healthcare, gpt-6.1-sol-healthcare, gpt-6.1-terra-healthcare, gpt-6.2-astra-healthcare, gpt-6.2-sol-healthcare, gpt-6.3-astra-healthcare, tts-1-1106, tts-1-hd-1106",
   "gpt-5.6-cyber: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-6-cyber: unrecognised Model details bullet: '[PSP required for ZDR](/api/docs/guides/private-safety-processing#models-that-require-psp)'",
   "gpt-6-cyber: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -29878,7 +26995,12 @@
   "gpt-daybreak-red-latest: claims an id owned by 'gpt-5.6-cyber'; recorded as routes_to",
   "gpt-daybreak-blue-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-daybreak-blue-latest: claims an id owned by 'gpt-5.6-sol'; recorded as routes_to",
+  "gpt-5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-nano: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "o3-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o3: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-5.3-chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-5.2-chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-5.2-codex: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
@@ -29918,11 +27040,11 @@
  ],
  "extra": {
   "documentation_models": {
-   "gpt-6.2-astra": {
-    "canonical_model_id": "gpt-6.2-astra",
-    "display_name": "GPT-6.2 Astra",
-    "description": "Our most capable model for your hardest projects, from start to finish.",
-    "documentation_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md",
+   "gpt-6.3-astra": {
+    "canonical_model_id": "gpt-6.3-astra",
+    "display_name": "GPT-6.3 Astra",
+    "description": "Our flagship model for your hardest projects",
+    "documentation_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
     "aliases": [],
     "snapshots": [],
     "default_snapshot": null,
@@ -29966,7 +27088,7 @@
       "output": false
      },
      "audio": {
-      "input": false,
+      "input": true,
       "output": false
      },
      "video": {
@@ -30013,7 +27135,8 @@
      "skills": true,
      "apply_patch": true,
      "tool_search": true,
-     "computer_use": true
+     "computer_use": true,
+     "video_read": true
     },
     "context_window": 1050000,
     "max_input_tokens": 922000,
@@ -30151,7 +27274,7 @@
      }
     },
     "warnings": [
-     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'"
+     "unrecognised tool key 'video_read' (kept)"
     ]
    },
    "gpt-6.2-sol": {
@@ -35574,6 +32697,242 @@
     "warnings": [
      "unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
      "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
+    ]
+   },
+   "gpt-6.2-astra": {
+    "canonical_model_id": "gpt-6.2-astra",
+    "display_name": "GPT-6.2 Astra",
+    "description": "A reasoning model for coding, computer use, and document editing.",
+    "documentation_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md",
+    "aliases": [],
+    "snapshots": [],
+    "default_snapshot": null,
+    "routes_to": null,
+    "snapshot_status": {},
+    "reasoning": {
+     "supported": true,
+     "efforts": null,
+     "default_effort": null
+    },
+    "function_calling": true,
+    "structured_outputs": true,
+    "streaming": true,
+    "fine_tuning": false,
+    "prompt_caching": true,
+    "features": {
+     "function_calling": true,
+     "streaming": true,
+     "image_input": true,
+     "structured_outputs": true,
+     "prompt_caching": true,
+     "file_search": true,
+     "web_search": true,
+     "file_uploads": false,
+     "fine_tuning": false,
+     "evals": false,
+     "stored_completions": false,
+     "predicted_outputs": false,
+     "inpainting": false,
+     "mcp": false,
+     "image_generation": false,
+     "system_messages": false
+    },
+    "modalities": {
+     "text": {
+      "input": true,
+      "output": true
+     },
+     "image": {
+      "input": true,
+      "output": false
+     },
+     "audio": {
+      "input": false,
+      "output": false
+     },
+     "video": {
+      "input": false,
+      "output": false
+     }
+    },
+    "endpoints": {
+     "chat_completions": true,
+     "responses": true,
+     "realtime": false,
+     "assistants": false,
+     "batch": true,
+     "fine_tuning": false,
+     "image_generation": false,
+     "videos": false,
+     "image_edit": false,
+     "speech_generation": false,
+     "transcription": false,
+     "translation": false
+    },
+    "endpoints_raw": {
+     "v1/chat/completions": "Supported",
+     "v1/responses": "Supported",
+     "v1/realtime": "Not supported",
+     "v1/assistants": "Not supported",
+     "v1/batch": "Supported",
+     "v1/fine-tuning": "Not supported",
+     "v1/images/generations": "Not supported",
+     "v1/videos": "Not supported",
+     "v1/images/edits": "Not supported",
+     "v1/audio/speech": "Not supported",
+     "v1/audio/transcriptions": "Not supported",
+     "v1/audio/translations": "Not supported"
+    },
+    "tools": {
+     "web_search": true,
+     "mcp": true,
+     "function_calling": false,
+     "file_search": true,
+     "code_interpreter": true,
+     "image_generation": true,
+     "hosted_shell": true,
+     "skills": true,
+     "apply_patch": true,
+     "tool_search": true,
+     "computer_use": true
+    },
+    "context_window": 1050000,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "knowledge_cutoff": "2026-05-18",
+    "knowledge_cutoff_raw": "May 18, 2026",
+    "pricing": {
+     "input": 8.0,
+     "output": 40.0,
+     "cached_input": 0.4,
+     "currency": "USD",
+     "per": "1M tokens"
+    },
+    "provenance": {
+     "context_window": {
+      "section": "Model details",
+      "evidence": "bullet"
+     },
+     "max_input_tokens": {
+      "section": "Model details",
+      "evidence": "bullet"
+     },
+     "max_output_tokens": {
+      "section": "Model details",
+      "evidence": "bullet"
+     },
+     "knowledge_cutoff": {
+      "section": "Model details",
+      "evidence": "bullet"
+     },
+     "reasoning.supported": {
+      "section": "Model details",
+      "evidence": "Reasoning token support bullet"
+     },
+     "endpoints.chat_completions": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/chat/completions"
+     },
+     "endpoints.responses": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/responses"
+     },
+     "endpoints.realtime": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/realtime"
+     },
+     "endpoints.assistants": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/assistants"
+     },
+     "endpoints.batch": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/batch"
+     },
+     "endpoints.fine_tuning": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/fine-tuning"
+     },
+     "endpoints.image_generation": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/images/generations"
+     },
+     "endpoints.videos": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/videos"
+     },
+     "endpoints.image_edit": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/images/edits"
+     },
+     "endpoints.speech_generation": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/audio/speech"
+     },
+     "endpoints.transcription": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/audio/transcriptions"
+     },
+     "endpoints.translation": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/audio/translations"
+     },
+     "modalities.input": {
+      "section": "Model details",
+      "evidence": "Input modalities bullet"
+     },
+     "modalities.output": {
+      "section": "Model details",
+      "evidence": "Output modalities bullet"
+     },
+     "function_calling": {
+      "section": "Supported features",
+      "evidence": "listed"
+     },
+     "structured_outputs": {
+      "section": "Supported features",
+      "evidence": "listed"
+     },
+     "streaming": {
+      "section": "Supported features",
+      "evidence": "listed"
+     },
+     "prompt_caching": {
+      "section": "Supported features",
+      "evidence": "listed"
+     },
+     "features": {
+      "section": "Supported features",
+      "evidence": "positive list"
+     },
+     "fine_tuning": {
+      "section": "Endpoints",
+      "evidence": "table row",
+      "route": "v1/fine-tuning"
+     },
+     "tools": {
+      "section": "Supported tools",
+      "evidence": "positive list"
+     },
+     "pricing": {
+      "section": "Pricing",
+      "evidence": "Text tokens table"
+     }
+    },
+    "warnings": [
+     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'"
     ]
    },
    "gpt-audio-1.5": {
@@ -47570,7 +44929,7 @@
     "default_snapshot": "gpt-5-2025-08-07",
     "routes_to": null,
     "snapshot_status": {
-     "gpt-5-2025-08-07": "deprecated"
+     "gpt-5-2025-08-07": "shut_down"
     },
     "reasoning": {
      "supported": true,
@@ -47869,7 +45228,7 @@
     "default_snapshot": "gpt-5-mini-2025-08-07",
     "routes_to": null,
     "snapshot_status": {
-     "gpt-5-mini-2025-08-07": "deprecated"
+     "gpt-5-mini-2025-08-07": "shut_down"
     },
     "reasoning": {
      "supported": true,
@@ -48159,7 +45518,7 @@
     "default_snapshot": "gpt-5-nano-2025-08-07",
     "routes_to": null,
     "snapshot_status": {
-     "gpt-5-nano-2025-08-07": "deprecated"
+     "gpt-5-nano-2025-08-07": "shut_down"
     },
     "reasoning": {
      "supported": true,
@@ -48449,7 +45808,7 @@
     "default_snapshot": "gpt-5-pro-2025-10-06",
     "routes_to": null,
     "snapshot_status": {
-     "gpt-5-pro-2025-10-06": "deprecated"
+     "gpt-5-pro-2025-10-06": "shut_down"
     },
     "reasoning": {
      "supported": true,
@@ -48735,7 +46094,7 @@
     "default_snapshot": "o3-pro-2025-06-10",
     "routes_to": null,
     "snapshot_status": {
-     "o3-pro-2025-06-10": "deprecated"
+     "o3-pro-2025-06-10": "shut_down"
     },
     "reasoning": {
      "supported": true,
@@ -49021,7 +46380,7 @@
     "default_snapshot": "o3-2025-04-16",
     "routes_to": null,
     "snapshot_status": {
-     "o3-2025-04-16": "deprecated"
+     "o3-2025-04-16": "shut_down"
     },
     "reasoning": {
      "supported": true,
@@ -59406,8 +56765,8 @@
    }
   },
   "alias_index": {
-   "gpt-6.2-astra": {
-    "canonical_model_id": "gpt-6.2-astra",
+   "gpt-6.3-astra": {
+    "canonical_model_id": "gpt-6.3-astra",
     "relationship": "canonical"
    },
    "gpt-6.2-sol": {
@@ -59516,6 +56875,10 @@
    },
    "gpt-6.1-sol": {
     "canonical_model_id": "gpt-6.1-sol",
+    "relationship": "canonical"
+   },
+   "gpt-6.2-astra": {
+    "canonical_model_id": "gpt-6.2-astra",
     "relationship": "canonical"
    },
    "gpt-audio-1.5": {
@@ -60134,14 +57497,17 @@
    }
   ],
   "page_failures": [],
-  "pages_discovered": 108,
+  "pages_discovered": 109,
   "unmatched_api_models": [
    "gpt-5-search-api",
    "gpt-5-search-api-2025-10-14",
    "gpt-6-astra-healthcare",
+   "gpt-6-luna-healthcare",
    "gpt-6.1-sol-healthcare",
+   "gpt-6.1-terra-healthcare",
    "gpt-6.2-astra-healthcare",
    "gpt-6.2-sol-healthcare",
+   "gpt-6.3-astra-healthcare",
    "tts-1-1106",
    "tts-1-hd-1106"
   ],
@@ -60165,8 +57531,12 @@
    "gpt-4o-mini-search-preview",
    "gpt-4o-realtime-preview",
    "gpt-4o-search-preview",
+   "gpt-5",
    "gpt-5-chat-latest",
    "gpt-5-codex",
+   "gpt-5-mini",
+   "gpt-5-nano",
+   "gpt-5-pro",
    "gpt-5.1-chat-latest",
    "gpt-5.1-codex",
    "gpt-5.1-codex-max",
@@ -60187,6 +57557,7 @@
    "o1-mini",
    "o1-preview",
    "o1-pro",
+   "o3",
    "o3-deep-research",
    "o3-mini",
    "o3-pro",
@@ -60196,7 +57567,7 @@
    "text-moderation-stable"
   ],
   "header_facts": {
-   "gpt-6.2-astra": {
+   "gpt-6.3-astra": {
     "effort_sentence": false,
     "prose_alias": false
    },
@@ -60273,6 +57644,10 @@
     "prose_alias": false
    },
    "gpt-6.1-sol": {
+    "effort_sentence": false,
+    "prose_alias": false
+   },
+   "gpt-6.2-astra": {
     "effort_sentence": false,
     "prose_alias": false
    },
