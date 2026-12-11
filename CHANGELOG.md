@@ -12,6 +12,12 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.55] — 2026-12-11
+
+Data-only automatic release. Drift since v0.1.54:
+
+- openai: +4 model(s), -10 model(s), snapshots -5
+
 ## [0.1.54] — 2026-12-10
 
 Data-only automatic release. Drift since v0.1.53:
