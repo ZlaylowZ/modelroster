@@ -1,50 +1,20 @@
 {
  "provider": "openai",
  "first_run": false,
- "previous_retrieved_at": "2026-12-10T22:45:51Z",
- "retrieved_at": "2026-12-11T23:31:55Z",
+ "previous_retrieved_at": "2026-12-11T23:31:55Z",
+ "retrieved_at": "2026-12-12T22:12:19Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
-  "previous": 100,
+  "previous": 94,
   "current": 94
  },
- "added_models": [
-  "gpt-6-luna-healthcare",
-  "gpt-6.1-terra-healthcare",
-  "gpt-6.3-astra",
-  "gpt-6.3-astra-healthcare"
- ],
- "removed_models": [
-  "gpt-5",
-  "gpt-5-2025-08-07",
-  "gpt-5-mini",
-  "gpt-5-mini-2025-08-07",
-  "gpt-5-nano",
-  "gpt-5-nano-2025-08-07",
-  "gpt-5-pro",
-  "gpt-5-pro-2025-10-06",
-  "o3",
-  "o3-2025-04-16"
- ],
- "added_families": [
-  "gpt-6.3-astra"
- ],
- "removed_families": [
-  "gpt-5",
-  "gpt-5-mini",
-  "gpt-5-nano",
-  "gpt-5-pro",
-  "o3"
- ],
+ "added_models": [],
+ "removed_models": [],
+ "added_families": [],
+ "removed_families": [],
  "new_snapshots": [],
- "removed_snapshots": [
-  "gpt-5-2025-08-07",
-  "gpt-5-mini-2025-08-07",
-  "gpt-5-nano-2025-08-07",
-  "gpt-5-pro-2025-10-06",
-  "o3-2025-04-16"
- ],
+ "removed_snapshots": [],
  "changed_capabilities": {},
  "warnings": [
   "chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
