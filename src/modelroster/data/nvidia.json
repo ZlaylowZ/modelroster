@@ -2,7 +2,7 @@
  "provider": "nvidia",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-15T01:45:09Z",
+ "retrieved_at": "2026-12-16T02:20:23Z",
  "sources": {
   "listing": "https://integrate.api.nvidia.com/v1/models"
  },
@@ -12,7 +12,6 @@
   "google/gemma-3-12b-it",
   "google/gemma-3-4b-it",
   "minimaxai/minimax-m3.1-flash",
-  "mistralai/mistral-large-4-1t-a52b",
   "moonshotai/kimi-k3.1-pro",
   "nvidia/ai-synthetic-video-detector",
   "nvidia/cosmos-reason2-8b",
@@ -25,7 +24,7 @@
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
   "nvidia/nemotron-3-ultra-550b-a55b",
   "nvidia/nemotron-3.5-bolt-e4b",
-  "nvidia/nemotron-3.5-content-safety",
+  "nvidia/nemotron-3.5-decision-8b",
   "nvidia/nemotron-3.5-embed-1b",
   "nvidia/nemotron-3.5-embed-8b",
   "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -115,7 +114,7 @@
     "owned_by": "bigcode",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -191,7 +190,7 @@
     "owned_by": "fastino",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -267,7 +266,7 @@
     "owned_by": "google",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -343,7 +342,7 @@
     "owned_by": "google",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -419,83 +418,7 @@
     "owned_by": "minimaxai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
-   "parser_version": "2026.11.19-1",
-   "warnings": []
-  },
-  "mistralai/mistral-large-4-1t-a52b": {
-   "provider": "nvidia",
-   "model_id": "mistralai/mistral-large-4-1t-a52b",
-   "display_name": null,
-   "description": null,
-   "family": null,
-   "aliases": [],
-   "snapshots": [],
-   "default_snapshot": null,
-   "routes_to": null,
-   "relationship": "unknown",
-   "released": "1993-04-26",
-   "deprecated": null,
-   "shutdown_date": null,
-   "context_window": null,
-   "max_input_tokens": null,
-   "max_output_tokens": null,
-   "knowledge_cutoff": null,
-   "knowledge_cutoff_raw": null,
-   "modalities": {
-    "text": {
-     "input": null,
-     "output": null
-    },
-    "image": {
-     "input": null,
-     "output": null
-    },
-    "audio": {
-     "input": null,
-     "output": null
-    },
-    "video": {
-     "input": null,
-     "output": null
-    }
-   },
-   "capabilities": {
-    "reasoning": null,
-    "reasoning_efforts": null,
-    "default_effort": null,
-    "extended_thinking": null,
-    "tool_calling": null,
-    "structured_outputs": null,
-    "streaming": null,
-    "prompt_caching": null,
-    "fine_tuning": null,
-    "batch": null,
-    "citations": null,
-    "code_execution": null,
-    "pdf_input": null,
-    "extra": {}
-   },
-   "endpoints": {},
-   "builtin_tools": null,
-   "pricing": null,
-   "tier": "verified",
-   "provenance": {
-    "released": {
-     "section": "api:/models",
-     "evidence": "created timestamp"
-    }
-   },
-   "sources": {
-    "listing": "https://integrate.api.nvidia.com/v1/models",
-    "documentation": null
-   },
-   "raw": {
-    "created": 735790403,
-    "owned_by": "mistralai",
-    "object": "model"
-   },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -571,7 +494,7 @@
     "owned_by": "moonshotai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -647,7 +570,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -723,7 +646,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -799,7 +722,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -875,7 +798,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -951,7 +874,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1027,7 +950,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1103,7 +1026,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1179,7 +1102,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1255,7 +1178,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1331,7 +1254,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1407,13 +1330,13 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
-  "nvidia/nemotron-3.5-content-safety": {
+  "nvidia/nemotron-3.5-decision-8b": {
    "provider": "nvidia",
-   "model_id": "nvidia/nemotron-3.5-content-safety",
+   "model_id": "nvidia/nemotron-3.5-decision-8b",
    "display_name": null,
    "description": null,
    "family": null,
@@ -1483,7 +1406,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1559,7 +1482,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1635,7 +1558,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1711,7 +1634,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1787,7 +1710,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1863,7 +1786,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1939,7 +1862,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2015,7 +1938,7 @@
     "owned_by": "nvidia",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2091,7 +2014,7 @@
     "owned_by": "perplexity-ai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2167,7 +2090,7 @@
     "owned_by": "poolside",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2243,7 +2166,7 @@
     "owned_by": "qwen",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2319,7 +2242,7 @@
     "owned_by": "snowflake",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2395,7 +2318,7 @@
     "owned_by": "stepfun-ai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2471,7 +2394,7 @@
     "owned_by": "thinkingmachines",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2547,7 +2470,7 @@
     "owned_by": "thinkingmachines",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2623,14 +2546,14 @@
     "owned_by": "z-ai",
     "object": "model"
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:23Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   }
  },
  "stats": {
-  "api_models": 34,
-  "models": 34
+  "api_models": 33,
+  "models": 33
  },
  "warnings": [],
  "extra": {}

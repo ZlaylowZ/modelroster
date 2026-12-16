@@ -1,18 +1,21 @@
 {
  "provider": "nvidia",
  "first_run": false,
- "previous_retrieved_at": "2026-12-13T21:37:38Z",
- "retrieved_at": "2026-12-15T01:45:09Z",
+ "previous_retrieved_at": "2026-12-15T01:45:09Z",
+ "retrieved_at": "2026-12-16T02:20:23Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
-  "previous": 33,
-  "current": 34
+  "previous": 34,
+  "current": 33
  },
  "added_models": [
-  "qwen/qwen4-35b-a3b"
+  "nvidia/nemotron-3.5-decision-8b"
  ],
- "removed_models": [],
+ "removed_models": [
+  "mistralai/mistral-large-4-1t-a52b",
+  "nvidia/nemotron-3.5-content-safety"
+ ],
  "added_families": [],
  "removed_families": [],
  "new_snapshots": [],

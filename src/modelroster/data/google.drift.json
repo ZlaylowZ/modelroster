@@ -1,26 +1,36 @@
 {
  "provider": "google",
  "first_run": false,
- "previous_retrieved_at": "2026-12-13T21:37:37Z",
- "retrieved_at": "2026-12-15T01:45:09Z",
+ "previous_retrieved_at": "2026-12-15T01:45:09Z",
+ "retrieved_at": "2026-12-16T02:20:22Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 70,
-  "current": 70
+  "current": 71
  },
- "added_models": [],
- "removed_models": [],
- "added_families": [],
- "removed_families": [],
+ "added_models": [
+  "models/gemini-decision-2",
+  "models/lyria-4"
+ ],
+ "removed_models": [
+  "models/lyria-realtime-exp"
+ ],
+ "added_families": [
+  "models/gemini-decision-2",
+  "models/lyria-4"
+ ],
+ "removed_families": [
+  "models/lyria-realtime-exp"
+ ],
  "new_snapshots": [],
  "removed_snapshots": [],
  "changed_capabilities": {},
  "warnings": [
   "models/gemini-decision-1: unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')",
+  "models/gemini-decision-2: unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')",
   "models/gemini-embedding-001: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
   "models/gemini-embedding-2: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
-  "models/gemini-embedding-2-preview: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
-  "models/lyria-realtime-exp: unrecognised generation method 'bidiGenerateMusic' (stored as endpoint 'bidi_generate_music')"
+  "models/gemini-embedding-2-preview: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
  ]
 }

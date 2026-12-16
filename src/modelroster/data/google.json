@@ -2,7 +2,7 @@
  "provider": "google",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-15T01:45:09Z",
+ "retrieved_at": "2026-12-16T02:20:22Z",
  "sources": {
   "listing": "https://generativelanguage.googleapis.com/v1beta/openai/models",
   "native": "https://generativelanguage.googleapis.com/v1beta/models"
@@ -55,6 +55,7 @@
   "models/gemini-4-live-translate",
   "models/gemini-4-neon",
   "models/gemini-decision-1",
+  "models/gemini-decision-2",
   "models/gemini-embedding-001",
   "models/gemini-embedding-2",
   "models/gemini-embedding-2-preview",
@@ -76,7 +77,7 @@
   "models/lyria-3-clip-preview",
   "models/lyria-3-pro-preview",
   "models/lyria-3.5",
-  "models/lyria-realtime-exp",
+  "models/lyria-4",
   "models/nano-banana-pro-preview"
  ],
  "models": {
@@ -200,7 +201,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -324,7 +325,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -448,7 +449,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -570,7 +571,7 @@
      "topK": 40
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -707,7 +708,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -844,7 +845,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -981,7 +982,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1120,7 +1121,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1249,7 +1250,7 @@
      "maxTemperature": 1
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1388,7 +1389,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1521,7 +1522,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1654,7 +1655,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1787,7 +1788,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1915,7 +1916,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2054,7 +2055,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2183,7 +2184,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2322,7 +2323,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2460,7 +2461,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2598,7 +2599,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2736,7 +2737,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2874,7 +2875,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3013,7 +3014,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3151,7 +3152,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3290,7 +3291,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3413,7 +3414,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3542,7 +3543,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3681,7 +3682,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3820,7 +3821,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3959,7 +3960,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4098,7 +4099,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4221,7 +4222,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4349,7 +4350,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4472,7 +4473,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4611,7 +4612,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4750,7 +4751,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4889,7 +4890,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5018,7 +5019,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5147,7 +5148,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5270,7 +5271,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5402,7 +5403,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5540,7 +5541,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5678,7 +5679,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5816,7 +5817,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5948,7 +5949,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6071,7 +6072,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6209,7 +6210,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6329,7 +6330,129 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')"
+   ]
+  },
+  "models/gemini-decision-2": {
+   "provider": "google",
+   "model_id": "models/gemini-decision-2",
+   "display_name": "Gemini Decision 2",
+   "description": "Gemini Decision 2",
+   "family": "models/gemini-decision-2",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": null,
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": 262144,
+   "max_input_tokens": 262144,
+   "max_output_tokens": 1,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": null,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {
+    "chat_completions": true,
+    "generate_content": false,
+    "stream_generate_content": false,
+    "count_tokens": false,
+    "embed_content": false,
+    "batch_embed_contents": false,
+    "generate_answer": false,
+    "predict": false,
+    "predict_long_running": false,
+    "bidi_generate_content": false,
+    "create_cached_content": false,
+    "batch_generate_content": false,
+    "count_text_tokens": false,
+    "generate_text": false,
+    "embed_text": false,
+    "create_tuned_model": false,
+    "create_decision": true
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "endpoints.chat_completions": {
+     "section": "api:/v1beta/openai/models",
+     "evidence": "listed by the OpenAI-compatibility shim"
+    },
+    "context_window": {
+     "section": "api:/v1beta/models",
+     "evidence": "inputTokenLimit"
+    },
+    "max_input_tokens": {
+     "section": "api:/v1beta/models",
+     "evidence": "inputTokenLimit"
+    },
+    "max_output_tokens": {
+     "section": "api:/v1beta/models",
+     "evidence": "outputTokenLimit"
+    },
+    "endpoints": {
+     "section": "api:/v1beta/models",
+     "evidence": "supportedGenerationMethods"
+    }
+   },
+   "sources": {
+    "listing": "https://generativelanguage.googleapis.com/v1beta/openai/models",
+    "documentation": null,
+    "native": "https://generativelanguage.googleapis.com/v1beta/models"
+   },
+   "raw": {
+    "owned_by": "google",
+    "object": "model",
+    "native": {
+     "name": "models/gemini-decision-2",
+     "version": "gemini-decision-2",
+     "displayName": "Gemini Decision 2",
+     "inputTokenLimit": 262144,
+     "outputTokenLimit": 1,
+     "supportedGenerationMethods": [
+      "createDecision"
+     ]
+    }
+   },
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')"
@@ -6454,7 +6577,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6579,7 +6702,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6704,7 +6827,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6845,7 +6968,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6984,7 +7107,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7122,7 +7245,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7260,7 +7383,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7397,7 +7520,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7534,7 +7657,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7671,7 +7794,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7810,7 +7933,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7949,7 +8072,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8072,7 +8195,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8200,7 +8323,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8323,7 +8446,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8460,7 +8583,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8597,7 +8720,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8694,7 +8817,7 @@
      "outputTokenLimit": 65536
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8822,7 +8945,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8950,7 +9073,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9078,16 +9201,16 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
-  "models/lyria-realtime-exp": {
+  "models/lyria-4": {
    "provider": "google",
-   "model_id": "models/lyria-realtime-exp",
-   "display_name": "Lyria Realtime Experimental",
-   "description": "Lyria Realtime Experimental",
-   "family": "models/lyria-realtime-exp",
+   "model_id": "models/lyria-4",
+   "display_name": "Lyria 4",
+   "description": "Music Generation model",
+   "family": "models/lyria-4",
    "aliases": [],
    "snapshots": [],
    "default_snapshot": null,
@@ -9103,8 +9226,8 @@
    "knowledge_cutoff_raw": null,
    "modalities": {
     "text": {
-     "input": null,
-     "output": null
+     "input": true,
+     "output": true
     },
     "image": {
      "input": null,
@@ -9120,13 +9243,13 @@
     }
    },
    "capabilities": {
-    "reasoning": null,
+    "reasoning": true,
     "reasoning_efforts": null,
     "default_effort": null,
-    "extended_thinking": null,
+    "extended_thinking": true,
     "tool_calling": null,
     "structured_outputs": null,
-    "streaming": null,
+    "streaming": false,
     "prompt_caching": null,
     "fine_tuning": null,
     "batch": null,
@@ -9137,9 +9260,9 @@
    },
    "endpoints": {
     "chat_completions": true,
-    "generate_content": false,
+    "generate_content": true,
     "stream_generate_content": false,
-    "count_tokens": false,
+    "count_tokens": true,
     "embed_content": false,
     "batch_embed_contents": false,
     "generate_answer": false,
@@ -9151,8 +9274,7 @@
     "count_text_tokens": false,
     "generate_text": false,
     "embed_text": false,
-    "create_tuned_model": false,
-    "bidi_generate_music": true
+    "create_tuned_model": false
    },
    "builtin_tools": null,
    "pricing": null,
@@ -9177,6 +9299,18 @@
     "endpoints": {
      "section": "api:/v1beta/models",
      "evidence": "supportedGenerationMethods"
+    },
+    "streaming": {
+     "section": "api:/v1beta/models",
+     "evidence": "supportedGenerationMethods contains streamGenerateContent"
+    },
+    "reasoning": {
+     "section": "api:/v1beta/models",
+     "evidence": "thinking"
+    },
+    "extended_thinking": {
+     "section": "api:/v1beta/models",
+     "evidence": "thinking"
     }
    },
    "sources": {
@@ -9188,21 +9322,25 @@
     "owned_by": "google",
     "object": "model",
     "native": {
-     "name": "models/lyria-realtime-exp",
-     "version": "lyria-realtime-exp",
-     "displayName": "Lyria Realtime Experimental",
+     "name": "models/lyria-4",
+     "version": "4.0",
+     "displayName": "Lyria 4",
      "inputTokenLimit": 1048576,
      "outputTokenLimit": 65536,
      "supportedGenerationMethods": [
-      "bidiGenerateMusic"
-     ]
+      "generateContent",
+      "countTokens"
+     ],
+     "temperature": 1,
+     "topP": 0.95,
+     "topK": 64,
+     "maxTemperature": 2,
+     "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
-   "warnings": [
-    "unrecognised generation method 'bidiGenerateMusic' (stored as endpoint 'bidi_generate_music')"
-   ]
+   "warnings": []
   },
   "models/nano-banana-pro-preview": {
    "provider": "google",
@@ -9338,21 +9476,21 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-15T01:45:09Z",
+   "retrieved_at": "2026-12-16T02:20:22Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   }
  },
  "stats": {
-  "api_models": 70,
-  "models": 70
+  "api_models": 71,
+  "models": 71
  },
  "warnings": [
   "models/gemini-decision-1: unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')",
+  "models/gemini-decision-2: unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')",
   "models/gemini-embedding-001: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
   "models/gemini-embedding-2: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
-  "models/gemini-embedding-2-preview: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')",
-  "models/lyria-realtime-exp: unrecognised generation method 'bidiGenerateMusic' (stored as endpoint 'bidi_generate_music')"
+  "models/gemini-embedding-2-preview: unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
  ],
  "extra": {}
 }
