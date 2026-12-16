@@ -2,7 +2,7 @@
  "provider": "google",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-16T02:20:22Z",
+ "retrieved_at": "2026-12-16T17:15:02Z",
  "sources": {
   "listing": "https://generativelanguage.googleapis.com/v1beta/openai/models",
   "native": "https://generativelanguage.googleapis.com/v1beta/models"
@@ -201,7 +201,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -325,7 +325,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -449,7 +449,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -571,7 +571,7 @@
      "topK": 40
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -708,7 +708,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -845,7 +845,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -982,7 +982,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1121,7 +1121,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1250,7 +1250,7 @@
      "maxTemperature": 1
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1389,7 +1389,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1522,7 +1522,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1655,7 +1655,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1788,7 +1788,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1916,7 +1916,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2055,7 +2055,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2184,7 +2184,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2323,7 +2323,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2461,7 +2461,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2599,7 +2599,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2737,7 +2737,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2875,7 +2875,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3014,7 +3014,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3152,7 +3152,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3291,7 +3291,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3414,7 +3414,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3543,7 +3543,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3682,7 +3682,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3821,7 +3821,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3960,7 +3960,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4099,7 +4099,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4222,7 +4222,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4350,7 +4350,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4473,7 +4473,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4612,7 +4612,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4751,7 +4751,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4890,7 +4890,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5019,7 +5019,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5148,7 +5148,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5271,7 +5271,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5403,7 +5403,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5541,7 +5541,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5679,7 +5679,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5817,7 +5817,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5949,7 +5949,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6072,7 +6072,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6210,7 +6210,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6330,7 +6330,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')"
@@ -6452,7 +6452,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')"
@@ -6577,7 +6577,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6702,7 +6702,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6827,7 +6827,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6968,7 +6968,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7107,7 +7107,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7245,7 +7245,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7383,7 +7383,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7520,7 +7520,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7657,7 +7657,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7794,7 +7794,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7933,7 +7933,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8072,7 +8072,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8195,7 +8195,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8323,7 +8323,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8446,7 +8446,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8583,7 +8583,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8720,7 +8720,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8817,7 +8817,7 @@
      "outputTokenLimit": 65536
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8945,7 +8945,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9073,7 +9073,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9201,7 +9201,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9338,7 +9338,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9476,7 +9476,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T02:20:22Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   }

@@ -1,28 +1,18 @@
 {
  "provider": "google",
  "first_run": false,
- "previous_retrieved_at": "2026-12-15T01:45:09Z",
- "retrieved_at": "2026-12-16T02:20:22Z",
+ "previous_retrieved_at": "2026-12-16T02:20:22Z",
+ "retrieved_at": "2026-12-16T17:15:02Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
-  "previous": 70,
+  "previous": 71,
   "current": 71
  },
- "added_models": [
-  "models/gemini-decision-2",
-  "models/lyria-4"
- ],
- "removed_models": [
-  "models/lyria-realtime-exp"
- ],
- "added_families": [
-  "models/gemini-decision-2",
-  "models/lyria-4"
- ],
- "removed_families": [
-  "models/lyria-realtime-exp"
- ],
+ "added_models": [],
+ "removed_models": [],
+ "added_families": [],
+ "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
  "changed_capabilities": {},

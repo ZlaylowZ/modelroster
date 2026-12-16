@@ -2,7 +2,7 @@
  "provider": "mistral",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-16T02:20:23Z",
+ "retrieved_at": "2026-12-16T17:15:02Z",
  "sources": {
   "listing": "https://api.mistral.ai/v1/models"
  },
@@ -225,12 +225,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -387,12 +387,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -549,12 +549,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -713,12 +713,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -873,12 +873,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1038,12 +1038,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1203,12 +1203,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1372,12 +1372,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1536,12 +1536,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1698,12 +1698,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1860,12 +1860,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2022,12 +2022,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2184,12 +2184,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2346,12 +2346,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2508,12 +2508,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2672,12 +2672,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2836,12 +2836,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2998,12 +2998,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3160,12 +3160,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3320,12 +3320,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3483,12 +3483,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3646,12 +3646,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3809,12 +3809,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3978,12 +3978,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4147,12 +4147,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4316,12 +4316,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4485,12 +4485,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4654,12 +4654,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4823,12 +4823,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4983,12 +4983,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5146,12 +5146,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5309,12 +5309,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5472,12 +5472,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5635,12 +5635,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5798,12 +5798,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5961,12 +5961,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6125,12 +6125,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6289,12 +6289,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6453,12 +6453,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6622,12 +6622,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6791,12 +6791,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6957,12 +6957,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7123,12 +7123,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7290,12 +7290,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7457,12 +7457,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7619,12 +7619,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7781,12 +7781,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7948,12 +7948,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8110,12 +8110,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8272,12 +8272,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8438,12 +8438,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8600,12 +8600,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8762,12 +8762,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8928,12 +8928,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9090,12 +9090,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9252,12 +9252,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9414,12 +9414,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9576,12 +9576,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9741,12 +9741,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9906,12 +9906,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10066,12 +10066,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10226,12 +10226,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10391,12 +10391,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797387622,
+    "created": 1797441302,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-16T02:20:23Z",
+   "retrieved_at": "2026-12-16T17:15:02Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
