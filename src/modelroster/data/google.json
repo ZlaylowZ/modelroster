@@ -2,7 +2,7 @@
  "provider": "google",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-16T17:15:02Z",
+ "retrieved_at": "2026-12-17T13:06:16Z",
  "sources": {
   "listing": "https://generativelanguage.googleapis.com/v1beta/openai/models",
   "native": "https://generativelanguage.googleapis.com/v1beta/models"
@@ -61,6 +61,8 @@
   "models/gemini-embedding-2-preview",
   "models/gemini-flash-latest",
   "models/gemini-flash-lite-latest",
+  "models/gemini-live-1",
+  "models/gemini-live-duplex-1",
   "models/gemini-nano-banana-2.1",
   "models/gemini-nano-banana-3",
   "models/gemini-omni-1.1-flash",
@@ -201,7 +203,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -325,7 +327,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -449,7 +451,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -571,7 +573,7 @@
      "topK": 40
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -708,7 +710,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -845,7 +847,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -982,7 +984,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1121,7 +1123,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1250,7 +1252,7 @@
      "maxTemperature": 1
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1389,7 +1391,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1522,7 +1524,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1655,7 +1657,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1788,7 +1790,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -1916,7 +1918,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2055,7 +2057,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2184,7 +2186,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2323,7 +2325,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2461,7 +2463,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2599,7 +2601,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2737,7 +2739,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -2875,7 +2877,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3014,7 +3016,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3152,7 +3154,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3291,7 +3293,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3414,7 +3416,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3543,7 +3545,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3682,7 +3684,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3821,7 +3823,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -3960,7 +3962,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4099,7 +4101,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4222,7 +4224,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4350,7 +4352,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4473,7 +4475,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4612,7 +4614,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4751,7 +4753,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -4890,7 +4892,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5019,7 +5021,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5148,7 +5150,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5271,7 +5273,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5403,7 +5405,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5541,7 +5543,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5679,7 +5681,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5817,7 +5819,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -5949,7 +5951,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6072,7 +6074,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6210,7 +6212,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -6330,7 +6332,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')"
@@ -6452,7 +6454,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')"
@@ -6577,7 +6579,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6702,7 +6704,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6827,7 +6829,7 @@
      ]
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised generation method 'asyncBatchEmbedContent' (stored as endpoint 'async_batch_embed_content')"
@@ -6968,7 +6970,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7107,7 +7109,223 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": []
+  },
+  "models/gemini-live-1": {
+   "provider": "google",
+   "model_id": "models/gemini-live-1",
+   "display_name": "Gemini Live 1",
+   "description": "Gemini Live 1",
+   "family": "models/gemini-live-1",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": null,
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": 131072,
+   "max_input_tokens": 131072,
+   "max_output_tokens": 65536,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": true,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": true,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {
+    "chat_completions": true
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "endpoints.chat_completions": {
+     "section": "api:/v1beta/openai/models",
+     "evidence": "listed by the OpenAI-compatibility shim"
+    },
+    "context_window": {
+     "section": "api:/v1beta/models",
+     "evidence": "inputTokenLimit"
+    },
+    "max_input_tokens": {
+     "section": "api:/v1beta/models",
+     "evidence": "inputTokenLimit"
+    },
+    "max_output_tokens": {
+     "section": "api:/v1beta/models",
+     "evidence": "outputTokenLimit"
+    },
+    "reasoning": {
+     "section": "api:/v1beta/models",
+     "evidence": "thinking"
+    },
+    "extended_thinking": {
+     "section": "api:/v1beta/models",
+     "evidence": "thinking"
+    }
+   },
+   "sources": {
+    "listing": "https://generativelanguage.googleapis.com/v1beta/openai/models",
+    "documentation": null,
+    "native": "https://generativelanguage.googleapis.com/v1beta/models"
+   },
+   "raw": {
+    "owned_by": "google",
+    "object": "model",
+    "native": {
+     "name": "models/gemini-live-1",
+     "version": "gemini-live-1",
+     "displayName": "Gemini Live 1",
+     "inputTokenLimit": 131072,
+     "outputTokenLimit": 65536,
+     "temperature": 1,
+     "topP": 0.95,
+     "topK": 64,
+     "maxTemperature": 2,
+     "thinking": true
+    }
+   },
+   "retrieved_at": "2026-12-17T13:06:16Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": []
+  },
+  "models/gemini-live-duplex-1": {
+   "provider": "google",
+   "model_id": "models/gemini-live-duplex-1",
+   "display_name": "Gemini Live Duplex 1",
+   "description": "Gemini Live Duplex 1",
+   "family": "models/gemini-live-duplex-1",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": null,
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": 1048576,
+   "max_input_tokens": 1048576,
+   "max_output_tokens": 65536,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": null,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": true,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": true,
+    "tool_calling": null,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {}
+   },
+   "endpoints": {
+    "chat_completions": true
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "endpoints.chat_completions": {
+     "section": "api:/v1beta/openai/models",
+     "evidence": "listed by the OpenAI-compatibility shim"
+    },
+    "context_window": {
+     "section": "api:/v1beta/models",
+     "evidence": "inputTokenLimit"
+    },
+    "max_input_tokens": {
+     "section": "api:/v1beta/models",
+     "evidence": "inputTokenLimit"
+    },
+    "max_output_tokens": {
+     "section": "api:/v1beta/models",
+     "evidence": "outputTokenLimit"
+    },
+    "reasoning": {
+     "section": "api:/v1beta/models",
+     "evidence": "thinking"
+    },
+    "extended_thinking": {
+     "section": "api:/v1beta/models",
+     "evidence": "thinking"
+    }
+   },
+   "sources": {
+    "listing": "https://generativelanguage.googleapis.com/v1beta/openai/models",
+    "documentation": null,
+    "native": "https://generativelanguage.googleapis.com/v1beta/models"
+   },
+   "raw": {
+    "owned_by": "google",
+    "object": "model",
+    "native": {
+     "name": "models/gemini-live-duplex-1",
+     "version": "gemini-live-duplex-1",
+     "displayName": "Gemini Live Duplex 1",
+     "inputTokenLimit": 1048576,
+     "outputTokenLimit": 65536,
+     "thinking": true
+    }
+   },
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7245,7 +7463,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7383,7 +7601,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7520,7 +7738,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7657,7 +7875,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7794,7 +8012,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -7933,7 +8151,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8072,7 +8290,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8195,7 +8413,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8323,7 +8541,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8446,7 +8664,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8583,7 +8801,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8720,7 +8938,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8817,7 +9035,7 @@
      "outputTokenLimit": 65536
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -8945,7 +9163,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9073,7 +9291,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9201,7 +9419,7 @@
      "maxTemperature": 2
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9338,7 +9556,7 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   },
@@ -9476,14 +9694,14 @@
      "thinking": true
     }
    },
-   "retrieved_at": "2026-12-16T17:15:02Z",
+   "retrieved_at": "2026-12-17T13:06:16Z",
    "parser_version": "2026.11.19-1",
    "warnings": []
   }
  },
  "stats": {
-  "api_models": 71,
-  "models": 71
+  "api_models": 73,
+  "models": 73
  },
  "warnings": [
   "models/gemini-decision-1: unrecognised generation method 'createDecision' (stored as endpoint 'create_decision')",
