@@ -1,17 +1,27 @@
 {
  "provider": "mistral",
  "first_run": false,
- "previous_retrieved_at": "2026-12-16T17:15:02Z",
- "retrieved_at": "2026-12-17T13:06:17Z",
+ "previous_retrieved_at": "2026-12-17T13:06:17Z",
+ "retrieved_at": "2026-12-18T12:46:43Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 63,
-  "current": 63
+  "current": 67
  },
- "added_models": [],
+ "added_models": [
+  "mistral-5-0-flash",
+  "mistral-5-0-nano",
+  "mistral-5-flash",
+  "mistral-5-nano"
+ ],
  "removed_models": [],
- "added_families": [],
+ "added_families": [
+  "mistral-5-0-flash",
+  "mistral-5-0-nano",
+  "mistral-5-flash",
+  "mistral-5-nano"
+ ],
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
@@ -32,6 +42,10 @@
   "ministral-3b-latest: unrecognised capability key 'embedding' (kept in extra)",
   "ministral-8b-2512: unrecognised capability key 'embedding' (kept in extra)",
   "ministral-8b-latest: unrecognised capability key 'embedding' (kept in extra)",
+  "mistral-5-0-flash: unrecognised capability key 'embedding' (kept in extra)",
+  "mistral-5-0-nano: unrecognised capability key 'embedding' (kept in extra)",
+  "mistral-5-flash: unrecognised capability key 'embedding' (kept in extra)",
+  "mistral-5-nano: unrecognised capability key 'embedding' (kept in extra)",
   "mistral-code-fim-latest: unrecognised capability key 'embedding' (kept in extra)",
   "mistral-code-latest: unrecognised capability key 'embedding' (kept in extra)",
   "mistral-embed: unrecognised capability key 'embedding' (kept in extra)",

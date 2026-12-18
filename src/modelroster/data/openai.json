@@ -2,7 +2,7 @@
  "provider": "openai",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-17T13:06:31Z",
+ "retrieved_at": "2026-12-18T12:46:57Z",
  "sources": {
   "listing": "https://api.openai.com/v1/models",
   "documentation_catalog": "https://developers.openai.com/api/docs/models.md"
@@ -422,7 +422,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -753,7 +753,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -1089,7 +1089,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -1420,7 +1420,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -1756,7 +1756,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -2091,7 +2091,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -2431,7 +2431,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -2771,7 +2771,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -3102,7 +3102,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -3438,7 +3438,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-14"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -3729,7 +3729,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4025,7 +4025,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4321,7 +4321,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4610,7 +4610,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -4904,7 +4904,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5198,7 +5198,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5492,7 +5492,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5786,7 +5786,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -5859,7 +5859,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -5932,7 +5932,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -6274,7 +6274,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -6621,7 +6621,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -6953,7 +6953,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -7285,7 +7285,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -7603,7 +7603,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -7921,7 +7921,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -8259,7 +8259,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -8591,7 +8591,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -8923,7 +8923,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -9259,7 +9259,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -9595,7 +9595,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -9942,7 +9942,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -10294,7 +10294,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-04-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -10624,7 +10624,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -10954,7 +10954,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -11286,7 +11286,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -11618,7 +11618,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -11948,7 +11948,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -12278,7 +12278,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -12615,7 +12615,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -12961,7 +12961,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13298,7 +13298,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13620,7 +13620,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -13693,7 +13693,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -14015,7 +14015,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -14088,7 +14088,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -14410,7 +14410,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -14732,7 +14732,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
@@ -14806,7 +14806,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -15128,7 +15128,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
@@ -15202,7 +15202,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -15476,7 +15476,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'"
@@ -15549,7 +15549,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -15823,7 +15823,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: audio, video'"
@@ -15896,7 +15896,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -16171,7 +16171,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised tool key 'video_read' (kept)"
@@ -16244,7 +16244,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -16563,7 +16563,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -16871,7 +16871,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -17195,7 +17195,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -17528,7 +17528,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -17866,7 +17866,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -18163,7 +18163,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-10"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -18465,7 +18465,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-02-10"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -18762,7 +18762,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19059,7 +19059,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19356,7 +19356,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19653,7 +19653,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -19929,7 +19929,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -20205,7 +20205,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -20511,7 +20511,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-06-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised Model details bullet: 'Unsupported modalities: image, video'",
@@ -20798,7 +20798,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -21084,7 +21084,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -21403,7 +21403,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -21711,7 +21711,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22033,7 +22033,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-06-01"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22339,7 +22339,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22645,7 +22645,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -22969,7 +22969,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -23290,7 +23290,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -23616,7 +23616,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-20"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -23914,7 +23914,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -24212,7 +24212,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -24498,7 +24498,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -24784,7 +24784,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25070,7 +25070,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25336,7 +25336,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25602,7 +25602,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -25868,7 +25868,7 @@
     "owned_by": "openai-internal",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -26150,7 +26150,7 @@
     "owned_by": "openai-internal",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -26223,7 +26223,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -26505,7 +26505,7 @@
     "owned_by": "system",
     "shutdown_date": "2027-01-06"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
@@ -26578,7 +26578,7 @@
     "owned_by": "system",
     "shutdown_date": null
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "No official model documentation record matched this API model ID."
@@ -26860,7 +26860,7 @@
     "owned_by": "openai-internal",
     "shutdown_date": "2027-02-26"
    },
-   "retrieved_at": "2026-12-17T13:06:30Z",
+   "retrieved_at": "2026-12-18T12:46:57Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')"
