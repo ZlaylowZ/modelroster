@@ -12,6 +12,12 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.59] — 2026-12-18
+
+Data-only automatic release. Drift since v0.1.58:
+
+- mistral: +4 model(s)
+
 ## [0.1.58] — 2026-12-17
 
 Data-only automatic release. Drift since v0.1.57:
