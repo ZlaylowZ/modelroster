@@ -1,17 +1,23 @@
 {
  "provider": "google",
  "first_run": false,
- "previous_retrieved_at": "2026-12-17T13:06:16Z",
- "retrieved_at": "2026-12-18T12:46:42Z",
+ "previous_retrieved_at": "2026-12-18T12:46:42Z",
+ "retrieved_at": "2026-12-19T12:09:05Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 73,
-  "current": 73
+  "current": 75
  },
- "added_models": [],
+ "added_models": [
+  "models/gemini-4-helium",
+  "models/gemini-helium"
+ ],
  "removed_models": [],
- "added_families": [],
+ "added_families": [
+  "models/gemini-4-helium",
+  "models/gemini-helium"
+ ],
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],

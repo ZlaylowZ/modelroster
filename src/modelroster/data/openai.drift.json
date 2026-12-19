@@ -1,181 +1,1733 @@
 {
  "provider": "openai",
  "first_run": false,
- "previous_retrieved_at": "2026-12-17T13:06:31Z",
- "retrieved_at": "2026-12-18T12:46:57Z",
+ "previous_retrieved_at": "2026-12-18T12:46:57Z",
+ "retrieved_at": "2026-12-19T12:09:20Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
   "previous": 94,
-  "current": 94
+  "current": 95
  },
- "added_models": [],
+ "added_models": [
+  "gpt-live-1.2"
+ ],
  "removed_models": [],
- "added_families": [],
+ "added_families": [
+  "gpt-live-1.2"
+ ],
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
- "changed_capabilities": {},
+ "changed_capabilities": {
+  "chat-latest": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4.1": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4.1-2025-04-14": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4.1-mini": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4.1-mini-2025-04-14": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4o": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4o-2024-08-06": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4o-2024-11-20": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4o-mini": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4o-mini-2024-07-18": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-4o-mini-transcribe": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini-transcribe-2025-03-20": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini-transcribe-2025-12-15": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini-tts": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini-tts-2025-03-20": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini-tts-2025-12-15": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-transcribe": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-4o-transcribe-diarize": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-5.1": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.1-2025-11-13": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.2": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.2-2025-12-11": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.2-pro": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-5.2-pro-2025-12-11": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-5.3-codex": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-5.4": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.4-2026-03-05": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.4-mini": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.4-mini-2026-03-17": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.4-nano": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.4-nano-2026-03-17": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.4-pro": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-5.4-pro-2026-03-05": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-5.5": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.5-2026-04-23": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.5-pro": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.5-pro-2026-04-23": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.6-luna": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.6-sol": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-5.6-terra": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6-astra": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6-luna": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6-sol": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6.1-sol": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6.1-terra": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6.2-astra": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6.2-sol": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-6.3-astra": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-audio": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-audio-1.5": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-audio-2025-08-28": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-audio-mini": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-audio-mini-2025-12-15": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-image-2": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-image-2-2026-04-21": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-image-2.5-flare": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-image-2.5-flare-2026-09-08": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-image-2.5-sunburst": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-image-2.5-sunburst-2026-09-08": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "gpt-image-2.6-flare": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-image-2.6-sunburst": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-live-1": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-live-1.1": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-live-transcribe": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-1.5": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-2": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-2.1": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-2.1-mini": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-2025-08-28": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-mini": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-mini-2025-12-15": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-translate": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-realtime-whisper": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "gpt-transcribe": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "omni-moderation-2024-09-26": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "omni-moderation-latest": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "text-embedding-3-large": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "text-embedding-3-small": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "text-embedding-ada-002": [
+   [
+    "capabilities.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "true",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "true"
+   ]
+  ],
+  "tts-1": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "tts-1-hd": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ],
+  "whisper-1": [
+   [
+    "capabilities.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.batch",
+    "false",
+    "unknown"
+   ],
+   [
+    "endpoints.v1_batches",
+    "unknown",
+    "false"
+   ]
+  ]
+ },
  "warnings": [
   "chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "chat-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4.1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4.1-2025-04-14: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4.1-2025-04-14: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4.1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4.1-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4.1-mini-2025-04-14: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4.1-mini-2025-04-14: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-2024-08-06: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-2024-08-06: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-2024-11-20: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-2024-11-20: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-2024-07-18: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-2024-07-18: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-transcribe: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-transcribe: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-transcribe-2025-03-20: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-transcribe-2025-03-20: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-transcribe-2025-12-15: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-transcribe-2025-12-15: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-tts: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-tts: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-tts-2025-03-20: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-tts-2025-03-20: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-tts-2025-12-15: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-tts-2025-12-15: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-transcribe: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-transcribe: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-transcribe-diarize: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-transcribe-diarize: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5-search-api: No official model documentation record matched this API model ID.",
   "gpt-5-search-api-2025-10-14: No official model documentation record matched this API model ID.",
   "gpt-5.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.1-2025-11-13: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.1-2025-11-13: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.2: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.2: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.2-2025-12-11: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.2-2025-12-11: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.2-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.2-pro: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.2-pro-2025-12-11: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.2-pro-2025-12-11: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.3-codex: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.3-codex: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-2026-03-05: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-2026-03-05: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-mini-2026-03-17: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-mini-2026-03-17: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-nano: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-nano: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-nano-2026-03-17: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-nano-2026-03-17: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-pro: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.4-pro-2026-03-05: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.4-pro-2026-03-05: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.5: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.5-2026-04-23: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.5-2026-04-23: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.5-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.5-pro: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.5-pro-2026-04-23: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.5-pro-2026-04-23: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.6-luna: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.6-luna: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.6-sol: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.6-sol: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.6-terra: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.6-terra: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6-astra: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6-astra: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6-astra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6-luna: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6-luna: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6-luna-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6-sol: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6-sol: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6.1-sol: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
   "gpt-6.1-sol: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6.1-sol: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6.1-sol-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6.1-terra: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
   "gpt-6.1-terra: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6.1-terra: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6.1-terra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6.2-astra: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
+  "gpt-6.2-astra: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6.2-astra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-6.2-sol: unrecognised Model details bullet: 'Unsupported modalities: audio, video'",
+  "gpt-6.2-sol: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6.2-sol-healthcare: No official model documentation record matched this API model ID.",
+  "gpt-6.3-astra: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6.3-astra: unrecognised tool key 'video_read' (kept)",
   "gpt-6.3-astra-healthcare: No official model documentation record matched this API model ID.",
   "gpt-audio: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-audio: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-audio-1.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-audio-1.5: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-audio-2025-08-28: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-audio-2025-08-28: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-audio-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-audio-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-audio-mini-2025-12-15: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-audio-mini-2025-12-15: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2-2026-04-21: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2-2026-04-21: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2.5-flare: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2.5-flare: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2.5-flare-2026-09-08: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2.5-flare-2026-09-08: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2.5-sunburst: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2.5-sunburst: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2.5-sunburst-2026-09-08: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2.5-sunburst-2026-09-08: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2.6-flare: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2.6-flare: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-2.6-sunburst: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-2.6-sunburst: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-live-1: unrecognised Model details bullet: 'Unsupported modalities: image, video'",
   "gpt-live-1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-live-1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-live-1.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-live-1.1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
+  "gpt-live-1.2: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "gpt-live-transcribe: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-live-transcribe: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-1.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-1.5: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-2: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-2: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-2.1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-2.1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-2.1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-2.1-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-2025-08-28: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-2025-08-28: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-mini-2025-12-15: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-mini-2025-12-15: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-translate: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-translate: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-realtime-whisper: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-realtime-whisper: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-transcribe: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-transcribe: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "omni-moderation-2024-09-26: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "omni-moderation-2024-09-26: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "omni-moderation-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "omni-moderation-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "text-embedding-3-large: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "text-embedding-3-large: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "text-embedding-3-small: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "text-embedding-3-small: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "text-embedding-ada-002: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "text-embedding-ada-002: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "tts-1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "tts-1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "tts-1-1106: No official model documentation record matched this API model ID.",
   "tts-1-hd: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "tts-1-hd: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "tts-1-hd-1106: No official model documentation record matched this API model ID.",
   "whisper-1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "whisper-1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "id 'gpt-5.6-cyber' claimed by gpt-5.6-cyber, gpt-daybreak-red-latest; resolved to 'gpt-5.6-cyber'",
   "id 'gpt-5.6-sol' claimed by gpt-5.6-sol, gpt-daybreak-blue-latest; resolved to 'gpt-5.6-sol'",
   "id 'text-moderation-007' claimed by text-moderation-latest, text-moderation-stable; resolved to 'text-moderation-latest'",
   "11 API model id(s) have no documentation record: gpt-5-search-api, gpt-5-search-api-2025-10-14, gpt-6-astra-healthcare, gpt-6-luna-healthcare, gpt-6.1-sol-healthcare, gpt-6.1-terra-healthcare, gpt-6.2-astra-healthcare, gpt-6.2-sol-healthcare, gpt-6.3-astra-healthcare, tts-1-1106, tts-1-hd-1106",
   "gpt-5.6-cyber: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.6-cyber: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-6-cyber: unrecognised Model details bullet: '[PSP required for ZDR](/api/docs/guides/private-safety-processing#models-that-require-psp)'",
   "gpt-6-cyber: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-6-cyber: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-oss-120b: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-oss-120b: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-oss-20b: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-oss-20b: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-1.5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-1.5: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "chatgpt-image-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "chatgpt-image-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-image-1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-image-1-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-audio-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-audio-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-audio-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-audio-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-realtime-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-realtime-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-realtime-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-realtime-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-daybreak-red-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-daybreak-red-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-daybreak-red-latest: claims an id owned by 'gpt-5.6-cyber'; recorded as routes_to",
   "gpt-daybreak-blue-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-daybreak-blue-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-daybreak-blue-latest: claims an id owned by 'gpt-5.6-sol'; recorded as routes_to",
   "gpt-5: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5-nano: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-nano: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-pro: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o3-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o3-pro: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o3: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o3: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.3-chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.3-chat-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.2-chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.2-chat-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.2-codex: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.2-codex: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o3-deep-research: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o3-deep-research: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o4-mini-deep-research: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o4-mini-deep-research: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4.1-nano: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4.1-nano: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o4-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o4-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o1-pro: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o1-pro: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "computer-use-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "computer-use-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-mini-search-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-mini-search-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4o-search-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4o-search-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4.5-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4.5-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o3-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o3-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o1: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o1: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o1-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o1-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "o1-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "o1-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4-turbo: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4-turbo: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "babbage-002: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "babbage-002: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "babbage-002: contradiction: 'fine_tuning' listed under Supported features but v1/fine-tuning is Not supported",
   "chatgpt-4o-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "chatgpt-4o-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.1-codex: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.1-codex: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.1-codex-max: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.1-codex-max: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5.1-codex-mini: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.1-codex-mini: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5-codex: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-codex: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "codex-mini-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "codex-mini-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "davinci-002: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "davinci-002: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "davinci-002: contradiction: 'fine_tuning' listed under Supported features but v1/fine-tuning is Not supported",
   "gpt-3.5-turbo: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-3.5-turbo: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4-turbo-preview: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-4-turbo-preview: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-4-turbo-preview: contradiction: 'fine_tuning' listed under Supported features but v1/fine-tuning is Not supported",
   "gpt-5.1-chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5.1-chat-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "gpt-5-chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "gpt-5-chat-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "text-moderation-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "text-moderation-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "text-moderation-stable: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
+  "text-moderation-stable: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
   "text-moderation-stable: claims an id owned by 'text-moderation-latest'; recorded as routes_to"
  ]
 }
