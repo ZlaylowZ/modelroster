@@ -2,7 +2,7 @@
  "provider": "mistral",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-20T12:17:56Z",
+ "retrieved_at": "2026-12-21T15:23:37Z",
  "sources": {
   "listing": "https://api.mistral.ai/v1/models"
  },
@@ -58,17 +58,21 @@
   "voxtral-mini-realtime-latest",
   "voxtral-mini-transcribe-3",
   "voxtral-mini-transcribe-3-0",
+  "voxtral-mini-transcribe-3-1",
   "voxtral-mini-transcribe-realtime-2602",
   "voxtral-mini-transcribe-realtime-3",
   "voxtral-mini-transcribe-realtime-3-0",
+  "voxtral-mini-transcribe-realtime-3-1",
   "voxtral-mini-tts-2603",
   "voxtral-mini-tts-3",
   "voxtral-mini-tts-3-0",
+  "voxtral-mini-tts-3-1",
   "voxtral-mini-tts-latest",
   "voxtral-small-2507",
   "voxtral-small-latest",
   "voxtral-small-transcribe-3",
   "voxtral-small-transcribe-3-0",
+  "voxtral-small-transcribe-3-1",
   "zai-glm-5",
   "zai-glm-5-3",
   "zai-glm-5-3-flash",
@@ -91,7 +95,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 256000,
@@ -229,12 +233,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -253,7 +257,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 8192,
@@ -391,12 +395,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -415,7 +419,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 8192,
@@ -553,12 +557,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -579,7 +583,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 256000,
@@ -717,12 +721,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -739,7 +743,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -877,12 +881,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -904,7 +908,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -1042,12 +1046,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1069,7 +1073,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -1207,12 +1211,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1238,7 +1242,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -1376,12 +1380,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1402,7 +1406,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -1540,12 +1544,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1564,7 +1568,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -1702,12 +1706,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1726,7 +1730,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -1864,12 +1868,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -1888,7 +1892,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 131072,
@@ -2026,12 +2030,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2050,7 +2054,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 131072,
@@ -2188,12 +2192,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2212,7 +2216,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -2350,12 +2354,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2374,7 +2378,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -2512,12 +2516,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2536,7 +2540,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -2674,12 +2678,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2698,7 +2702,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -2836,12 +2840,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -2860,7 +2864,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -2998,12 +3002,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3022,7 +3026,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -3160,12 +3164,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3186,7 +3190,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 256000,
@@ -3324,12 +3328,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3350,7 +3354,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 256000,
@@ -3488,12 +3492,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3512,7 +3516,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 8192,
@@ -3650,12 +3654,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3674,7 +3678,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 8192,
@@ -3812,12 +3816,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3834,7 +3838,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -3972,12 +3976,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -3997,7 +4001,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -4135,12 +4139,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4160,7 +4164,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -4298,12 +4302,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4323,7 +4327,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -4461,12 +4465,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4492,7 +4496,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -4630,12 +4634,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4661,7 +4665,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -4799,12 +4803,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4830,7 +4834,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -4968,12 +4972,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -4999,7 +5003,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -5137,12 +5141,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5168,7 +5172,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -5306,12 +5310,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5337,7 +5341,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -5475,12 +5479,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5497,7 +5501,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 131072,
@@ -5635,12 +5639,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5660,7 +5664,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 16384,
@@ -5798,12 +5802,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5823,7 +5827,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 16384,
@@ -5961,12 +5965,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -5986,7 +5990,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 16384,
@@ -6124,12 +6128,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6149,7 +6153,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 16384,
@@ -6287,12 +6291,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6312,7 +6316,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 16384,
@@ -6450,12 +6454,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6475,7 +6479,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 16384,
@@ -6613,12 +6617,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6639,7 +6643,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -6777,12 +6781,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6803,7 +6807,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -6941,12 +6945,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -6967,7 +6971,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -7105,12 +7109,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7136,7 +7140,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -7274,12 +7278,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7305,7 +7309,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 262144,
@@ -7443,12 +7447,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7467,7 +7471,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 16384,
@@ -7609,12 +7613,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7633,7 +7637,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 16384,
@@ -7775,12 +7779,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7800,7 +7804,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 32768,
@@ -7942,12 +7946,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -7967,7 +7971,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 32768,
@@ -8109,12 +8113,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8133,7 +8137,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 65536,
@@ -8271,12 +8275,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8295,7 +8299,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 65536,
@@ -8433,12 +8437,172 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised capability key 'embedding' (kept in extra)"
+   ]
+  },
+  "voxtral-mini-transcribe-3-1": {
+   "provider": "mistral",
+   "model_id": "voxtral-mini-transcribe-3-1",
+   "display_name": "Voxtral Mini Transcribe 3.1",
+   "description": "Fast, cost-effective transcription with diarization in 40+ languages - ideal for high-volume audio processing at scale.",
+   "family": "voxtral-mini-transcribe-3-1",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-21",
+   "deprecated": false,
+   "shutdown_date": null,
+   "context_window": 65536,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": false,
+     "output": null
+    },
+    "audio": {
+     "input": false,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": false,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": false,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": false,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {
+     "mistral.completion_chat": false,
+     "mistral.function_calling": false,
+     "mistral.reasoning": false,
+     "mistral.completion_fim": false,
+     "mistral.fine_tuning": false,
+     "mistral.vision": false,
+     "mistral.ocr": false,
+     "mistral.classification": false,
+     "mistral.moderation": false,
+     "mistral.embedding": false,
+     "mistral.audio": false,
+     "mistral.audio_transcription": true,
+     "mistral.audio_transcription_realtime": false,
+     "mistral.audio_speech": false,
+     "mistral.unified_resources": false
+    }
+   },
+   "endpoints": {
+    "chat_completions": false,
+    "fim_completions": false,
+    "speech_generation": false,
+    "transcription": true,
+    "realtime_transcription": false,
+    "ocr": false,
+    "moderation": false,
+    "classification": false
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "released": {
+     "section": "api:/models",
+     "evidence": "created timestamp"
+    },
+    "tool_calling": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.function_calling"
+    },
+    "fine_tuning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.fine_tuning"
+    },
+    "reasoning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.reasoning"
+    },
+    "endpoints.chat_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_chat"
+    },
+    "endpoints.fim_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_fim"
+    },
+    "endpoints.speech_generation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_speech"
+    },
+    "endpoints.transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription"
+    },
+    "endpoints.realtime_transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription_realtime"
+    },
+    "endpoints.ocr": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.ocr"
+    },
+    "endpoints.moderation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.moderation"
+    },
+    "endpoints.classification": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.classification"
+    },
+    "modalities.image.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.vision"
+    },
+    "modalities.audio.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio"
+    },
+    "context_window": {
+     "section": "api:/v1/models",
+     "evidence": "max_context_length"
+    }
+   },
+   "sources": {
+    "listing": "https://api.mistral.ai/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1797866617,
+    "owned_by": "mistralai",
+    "object": "model",
+    "type": "base"
+   },
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8458,7 +8622,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 32768,
@@ -8600,12 +8764,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8624,7 +8788,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 65536,
@@ -8762,12 +8926,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8786,7 +8950,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 65536,
@@ -8924,12 +9088,172 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised capability key 'embedding' (kept in extra)"
+   ]
+  },
+  "voxtral-mini-transcribe-realtime-3-1": {
+   "provider": "mistral",
+   "model_id": "voxtral-mini-transcribe-realtime-3-1",
+   "display_name": "Voxtral Mini Transcribe Realtime 3.1",
+   "description": "Fast, cost-effective streaming transcription with diarization in 40+ languages - ideal for high-volume audio processing at scale.",
+   "family": "voxtral-mini-transcribe-realtime-3-1",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-21",
+   "deprecated": false,
+   "shutdown_date": null,
+   "context_window": 65536,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": false,
+     "output": null
+    },
+    "audio": {
+     "input": false,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": false,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": false,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": false,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {
+     "mistral.completion_chat": false,
+     "mistral.function_calling": false,
+     "mistral.reasoning": false,
+     "mistral.completion_fim": false,
+     "mistral.fine_tuning": false,
+     "mistral.vision": false,
+     "mistral.ocr": false,
+     "mistral.classification": false,
+     "mistral.moderation": false,
+     "mistral.embedding": false,
+     "mistral.audio": false,
+     "mistral.audio_transcription": false,
+     "mistral.audio_transcription_realtime": true,
+     "mistral.audio_speech": false,
+     "mistral.unified_resources": false
+    }
+   },
+   "endpoints": {
+    "chat_completions": false,
+    "fim_completions": false,
+    "speech_generation": false,
+    "transcription": false,
+    "realtime_transcription": true,
+    "ocr": false,
+    "moderation": false,
+    "classification": false
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "released": {
+     "section": "api:/models",
+     "evidence": "created timestamp"
+    },
+    "tool_calling": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.function_calling"
+    },
+    "fine_tuning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.fine_tuning"
+    },
+    "reasoning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.reasoning"
+    },
+    "endpoints.chat_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_chat"
+    },
+    "endpoints.fim_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_fim"
+    },
+    "endpoints.speech_generation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_speech"
+    },
+    "endpoints.transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription"
+    },
+    "endpoints.realtime_transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription_realtime"
+    },
+    "endpoints.ocr": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.ocr"
+    },
+    "endpoints.moderation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.moderation"
+    },
+    "endpoints.classification": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.classification"
+    },
+    "modalities.image.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.vision"
+    },
+    "modalities.audio.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio"
+    },
+    "context_window": {
+     "section": "api:/v1/models",
+     "evidence": "max_context_length"
+    }
+   },
+   "sources": {
+    "listing": "https://api.mistral.ai/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1797866617,
+    "owned_by": "mistralai",
+    "object": "model",
+    "type": "base"
+   },
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -8948,7 +9272,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 4096,
@@ -9090,12 +9414,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9114,7 +9438,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 4096,
@@ -9252,12 +9576,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9276,7 +9600,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 4096,
@@ -9414,12 +9738,172 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised capability key 'embedding' (kept in extra)"
+   ]
+  },
+  "voxtral-mini-tts-3-1": {
+   "provider": "mistral",
+   "model_id": "voxtral-mini-tts-3-1",
+   "display_name": "Voxtral Mini TTS 3.1",
+   "description": "Text-to-speech model that generates natural, expressive speech with controllable emotion and pace in 35+ languages and 50+ dialects.",
+   "family": "voxtral-mini-tts-3-1",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-21",
+   "deprecated": false,
+   "shutdown_date": null,
+   "context_window": 4096,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": false,
+     "output": null
+    },
+    "audio": {
+     "input": false,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": false,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": false,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": false,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {
+     "mistral.completion_chat": false,
+     "mistral.function_calling": false,
+     "mistral.reasoning": false,
+     "mistral.completion_fim": false,
+     "mistral.fine_tuning": false,
+     "mistral.vision": false,
+     "mistral.ocr": false,
+     "mistral.classification": false,
+     "mistral.moderation": false,
+     "mistral.embedding": false,
+     "mistral.audio": false,
+     "mistral.audio_transcription": false,
+     "mistral.audio_transcription_realtime": false,
+     "mistral.audio_speech": true,
+     "mistral.unified_resources": false
+    }
+   },
+   "endpoints": {
+    "chat_completions": false,
+    "fim_completions": false,
+    "speech_generation": true,
+    "transcription": false,
+    "realtime_transcription": false,
+    "ocr": false,
+    "moderation": false,
+    "classification": false
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "released": {
+     "section": "api:/models",
+     "evidence": "created timestamp"
+    },
+    "tool_calling": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.function_calling"
+    },
+    "fine_tuning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.fine_tuning"
+    },
+    "reasoning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.reasoning"
+    },
+    "endpoints.chat_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_chat"
+    },
+    "endpoints.fim_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_fim"
+    },
+    "endpoints.speech_generation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_speech"
+    },
+    "endpoints.transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription"
+    },
+    "endpoints.realtime_transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription_realtime"
+    },
+    "endpoints.ocr": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.ocr"
+    },
+    "endpoints.moderation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.moderation"
+    },
+    "endpoints.classification": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.classification"
+    },
+    "modalities.image.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.vision"
+    },
+    "modalities.audio.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio"
+    },
+    "context_window": {
+     "section": "api:/v1/models",
+     "evidence": "max_context_length"
+    }
+   },
+   "sources": {
+    "listing": "https://api.mistral.ai/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1797866617,
+    "owned_by": "mistralai",
+    "object": "model",
+    "type": "base"
+   },
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9438,7 +9922,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": true,
    "shutdown_date": "2027-02-28",
    "context_window": 4096,
@@ -9580,12 +10064,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9604,7 +10088,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 32768,
@@ -9742,12 +10226,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9766,7 +10250,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 32768,
@@ -9904,12 +10388,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -9928,7 +10412,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 65536,
@@ -10066,12 +10550,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10090,7 +10574,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 65536,
@@ -10228,12 +10712,172 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised capability key 'embedding' (kept in extra)"
+   ]
+  },
+  "voxtral-small-transcribe-3-1": {
+   "provider": "mistral",
+   "model_id": "voxtral-small-transcribe-3-1",
+   "display_name": "Voxtral Small Transcribe 3.1",
+   "description": "Our most accurate transcription model, with state-of-the-art multilingual transcription, diarization and context-biasing in 40+ languages.",
+   "family": "voxtral-small-transcribe-3-1",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-21",
+   "deprecated": false,
+   "shutdown_date": null,
+   "context_window": 65536,
+   "max_input_tokens": null,
+   "max_output_tokens": null,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": null,
+     "output": null
+    },
+    "image": {
+     "input": false,
+     "output": null
+    },
+    "audio": {
+     "input": false,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": false,
+    "reasoning_efforts": null,
+    "default_effort": null,
+    "extended_thinking": null,
+    "tool_calling": false,
+    "structured_outputs": null,
+    "streaming": null,
+    "prompt_caching": null,
+    "fine_tuning": false,
+    "batch": null,
+    "citations": null,
+    "code_execution": null,
+    "pdf_input": null,
+    "extra": {
+     "mistral.completion_chat": false,
+     "mistral.function_calling": false,
+     "mistral.reasoning": false,
+     "mistral.completion_fim": false,
+     "mistral.fine_tuning": false,
+     "mistral.vision": false,
+     "mistral.ocr": false,
+     "mistral.classification": false,
+     "mistral.moderation": false,
+     "mistral.embedding": false,
+     "mistral.audio": false,
+     "mistral.audio_transcription": true,
+     "mistral.audio_transcription_realtime": false,
+     "mistral.audio_speech": false,
+     "mistral.unified_resources": false
+    }
+   },
+   "endpoints": {
+    "chat_completions": false,
+    "fim_completions": false,
+    "speech_generation": false,
+    "transcription": true,
+    "realtime_transcription": false,
+    "ocr": false,
+    "moderation": false,
+    "classification": false
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "released": {
+     "section": "api:/models",
+     "evidence": "created timestamp"
+    },
+    "tool_calling": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.function_calling"
+    },
+    "fine_tuning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.fine_tuning"
+    },
+    "reasoning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.reasoning"
+    },
+    "endpoints.chat_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_chat"
+    },
+    "endpoints.fim_completions": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.completion_fim"
+    },
+    "endpoints.speech_generation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_speech"
+    },
+    "endpoints.transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription"
+    },
+    "endpoints.realtime_transcription": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio_transcription_realtime"
+    },
+    "endpoints.ocr": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.ocr"
+    },
+    "endpoints.moderation": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.moderation"
+    },
+    "endpoints.classification": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.classification"
+    },
+    "modalities.image.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.vision"
+    },
+    "modalities.audio.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.audio"
+    },
+    "context_window": {
+     "section": "api:/v1/models",
+     "evidence": "max_context_length"
+    }
+   },
+   "sources": {
+    "listing": "https://api.mistral.ai/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created": 1797866617,
+    "owned_by": "mistralai",
+    "object": "model",
+    "type": "base"
+   },
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10255,7 +10899,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -10393,12 +11037,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10420,7 +11064,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -10558,12 +11202,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10580,7 +11224,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -10718,12 +11362,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10740,7 +11384,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -10878,12 +11522,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -10905,7 +11549,7 @@
    "default_snapshot": null,
    "routes_to": null,
    "relationship": "canonical",
-   "released": "2026-12-20",
+   "released": "2026-12-21",
    "deprecated": false,
    "shutdown_date": null,
    "context_window": 1048576,
@@ -11043,12 +11687,12 @@
     "documentation": null
    },
    "raw": {
-    "created": 1797769076,
+    "created": 1797866617,
     "owned_by": "mistralai",
     "object": "model",
     "type": "base"
    },
-   "retrieved_at": "2026-12-20T12:17:56Z",
+   "retrieved_at": "2026-12-21T15:23:37Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised capability key 'embedding' (kept in extra)"
@@ -11056,8 +11700,8 @@
   }
  },
  "stats": {
-  "api_models": 67,
-  "models": 67
+  "api_models": 71,
+  "models": 71
  },
  "warnings": [
   "codestral-2508: unrecognised capability key 'embedding' (kept in extra)",
@@ -11111,17 +11755,21 @@
   "voxtral-mini-realtime-latest: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-transcribe-3: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-transcribe-3-0: unrecognised capability key 'embedding' (kept in extra)",
+  "voxtral-mini-transcribe-3-1: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-transcribe-realtime-2602: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-transcribe-realtime-3: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-transcribe-realtime-3-0: unrecognised capability key 'embedding' (kept in extra)",
+  "voxtral-mini-transcribe-realtime-3-1: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-tts-2603: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-tts-3: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-tts-3-0: unrecognised capability key 'embedding' (kept in extra)",
+  "voxtral-mini-tts-3-1: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-mini-tts-latest: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-small-2507: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-small-latest: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-small-transcribe-3: unrecognised capability key 'embedding' (kept in extra)",
   "voxtral-small-transcribe-3-0: unrecognised capability key 'embedding' (kept in extra)",
+  "voxtral-small-transcribe-3-1: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-5: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-5-3: unrecognised capability key 'embedding' (kept in extra)",
   "zai-glm-5-3-flash: unrecognised capability key 'embedding' (kept in extra)",

@@ -1,8 +1,8 @@
 {
  "provider": "openai",
  "first_run": false,
- "previous_retrieved_at": "2026-12-19T12:09:20Z",
- "retrieved_at": "2026-12-20T12:18:12Z",
+ "previous_retrieved_at": "2026-12-20T12:18:12Z",
+ "retrieved_at": "2026-12-21T15:23:51Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
@@ -15,7 +15,71 @@
  "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
- "changed_capabilities": {},
+ "changed_capabilities": {
+  "gpt-4.1": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4.1-2025-04-14": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4.1-mini": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4.1-mini-2025-04-14": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4o": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4o-2024-08-06": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4o-2024-11-20": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ],
+  "gpt-4o-mini-2024-07-18": [
+   [
+    "endpoints.assistants",
+    "true",
+    "false"
+   ]
+  ]
+ },
  "warnings": [
   "chat-latest: unrecognised endpoint route 'v1/live/sessions' (stored as 'v1_live_sessions')",
   "chat-latest: unrecognised endpoint route 'v1/batches' (stored as 'v1_batches')",
