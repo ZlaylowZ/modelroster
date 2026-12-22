@@ -12,6 +12,13 @@ Two version numbers matter:
 
 ## [Unreleased]
 
+## [0.1.62] — 2026-12-22
+
+Data-only automatic release. Drift since v0.1.61:
+
+- anthropic: +2 model(s)
+- openai: 83 record(s) changed
+
 ## [0.1.61] — 2026-12-21
 
 Data-only automatic release. Drift since v0.1.60:
