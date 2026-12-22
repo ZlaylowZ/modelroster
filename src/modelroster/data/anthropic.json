@@ -2,11 +2,13 @@
  "provider": "anthropic",
  "schema_version": 2,
  "parser_version": "2026.11.19-1",
- "retrieved_at": "2026-12-21T15:23:36Z",
+ "retrieved_at": "2026-12-22T14:01:19Z",
  "sources": {
   "listing": "https://api.anthropic.com/v1/models"
  },
  "model_order": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
   "claude-fable-5-2",
   "claude-haiku-5-5",
   "claude-sonnet-5-5",
@@ -23,6 +25,488 @@
   "claude-haiku-4-5-20251001"
  ],
  "models": {
+  "claude-sonnet-5-6": {
+   "provider": "anthropic",
+   "model_id": "claude-sonnet-5-6",
+   "display_name": "Claude Sonnet 5.6",
+   "description": null,
+   "family": "claude-sonnet-5-6",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-21",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": 1000000,
+   "max_input_tokens": 1000000,
+   "max_output_tokens": 128000,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": true,
+     "output": true
+    },
+    "image": {
+     "input": true,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": true,
+    "reasoning_efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "default_effort": null,
+    "extended_thinking": true,
+    "tool_calling": true,
+    "structured_outputs": true,
+    "streaming": true,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": true,
+    "citations": true,
+    "code_execution": true,
+    "pdf_input": true,
+    "extra": {
+     "effort_supported": true,
+     "thinking_types": [
+      "adaptive"
+     ],
+     "context_management": true,
+     "context_management.clear_tool_uses_20250919": true,
+     "context_management.clear_thinking_20251015": true,
+     "context_management.compact_20260112": true,
+     "async_tools": true,
+     "server_tools": true
+    }
+   },
+   "endpoints": {
+    "messages": true
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "max_input_tokens": {
+     "section": "api:/v1/models",
+     "evidence": "model object field"
+    },
+    "max_output_tokens": {
+     "section": "api:/v1/models",
+     "evidence": "model object field"
+    },
+    "context_window": {
+     "section": "api:/v1/models",
+     "evidence": "model object field",
+     "note": "max_input_tokens reported as context window"
+    },
+    "reasoning_efforts": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities object"
+    },
+    "reasoning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.thinking.supported"
+    },
+    "extended_thinking": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.thinking.supported"
+    },
+    "batch": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.batch.supported"
+    },
+    "citations": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.citations.supported"
+    },
+    "code_execution": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.code_execution.supported"
+    },
+    "pdf_input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.pdf_input.supported"
+    },
+    "structured_outputs": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.structured_outputs.supported"
+    },
+    "modalities.image.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.image_input.supported"
+    },
+    "modalities.text": {
+     "section": "api:/v1/models",
+     "evidence": "Messages API model (text in/out)"
+    },
+    "tool_calling": {
+     "section": "provider_docs",
+     "evidence": "provider-wide statement",
+     "url": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
+    },
+    "streaming": {
+     "section": "provider_docs",
+     "evidence": "provider-wide statement",
+     "url": "https://docs.anthropic.com/en/docs/build-with-claude/streaming"
+    },
+    "endpoints.messages": {
+     "section": "api:/v1/models",
+     "evidence": "listed by the Messages API models endpoint"
+    }
+   },
+   "sources": {
+    "listing": "https://api.anthropic.com/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created_at": "2026-12-21T00:00:00Z",
+    "type": "model",
+    "capabilities": {
+     "async_tools": {
+      "supported": true
+     },
+     "batch": {
+      "supported": true
+     },
+     "citations": {
+      "supported": true
+     },
+     "code_execution": {
+      "supported": true
+     },
+     "context_management": {
+      "supported": true,
+      "clear_tool_uses_20250919": {
+       "supported": true
+      },
+      "clear_thinking_20251015": {
+       "supported": true
+      },
+      "compact_20260112": {
+       "supported": true
+      }
+     },
+     "effort": {
+      "supported": true,
+      "low": {
+       "supported": true
+      },
+      "medium": {
+       "supported": true
+      },
+      "high": {
+       "supported": true
+      },
+      "xhigh": {
+       "supported": true
+      },
+      "max": {
+       "supported": true
+      }
+     },
+     "image_input": {
+      "supported": true
+     },
+     "pdf_input": {
+      "supported": true
+     },
+     "server_tools": {
+      "supported": true,
+      "code_execution": {
+       "supported": true
+      },
+      "web_search": {
+       "supported": true
+      }
+     },
+     "structured_outputs": {
+      "supported": true
+     },
+     "thinking": {
+      "supported": true,
+      "types": {
+       "enabled": {
+        "supported": false
+       },
+       "adaptive": {
+        "supported": true
+       },
+       "disabled": {
+        "supported": false
+       },
+       "between_tools": {
+        "supported": false
+       }
+      }
+     }
+    }
+   },
+   "retrieved_at": "2026-12-22T14:01:19Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised thinking type 'disabled'",
+    "unrecognised thinking type 'between_tools'",
+    "unrecognised capability block 'async_tools'",
+    "unrecognised capability block 'server_tools'"
+   ]
+  },
+  "claude-opus-5-6": {
+   "provider": "anthropic",
+   "model_id": "claude-opus-5-6",
+   "display_name": "Claude Opus 5.6",
+   "description": null,
+   "family": "claude-opus-5-6",
+   "aliases": [],
+   "snapshots": [],
+   "default_snapshot": null,
+   "routes_to": null,
+   "relationship": "canonical",
+   "released": "2026-12-21",
+   "deprecated": null,
+   "shutdown_date": null,
+   "context_window": 1000000,
+   "max_input_tokens": 1000000,
+   "max_output_tokens": 128000,
+   "knowledge_cutoff": null,
+   "knowledge_cutoff_raw": null,
+   "modalities": {
+    "text": {
+     "input": true,
+     "output": true
+    },
+    "image": {
+     "input": true,
+     "output": null
+    },
+    "audio": {
+     "input": null,
+     "output": null
+    },
+    "video": {
+     "input": null,
+     "output": null
+    }
+   },
+   "capabilities": {
+    "reasoning": true,
+    "reasoning_efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "default_effort": null,
+    "extended_thinking": true,
+    "tool_calling": true,
+    "structured_outputs": true,
+    "streaming": true,
+    "prompt_caching": null,
+    "fine_tuning": null,
+    "batch": true,
+    "citations": true,
+    "code_execution": true,
+    "pdf_input": true,
+    "extra": {
+     "effort_supported": true,
+     "thinking_types": [
+      "adaptive"
+     ],
+     "context_management": true,
+     "context_management.clear_tool_uses_20250919": true,
+     "context_management.clear_thinking_20251015": true,
+     "context_management.compact_20260112": true,
+     "async_tools": true,
+     "server_tools": true
+    }
+   },
+   "endpoints": {
+    "messages": true
+   },
+   "builtin_tools": null,
+   "pricing": null,
+   "tier": "verified",
+   "provenance": {
+    "max_input_tokens": {
+     "section": "api:/v1/models",
+     "evidence": "model object field"
+    },
+    "max_output_tokens": {
+     "section": "api:/v1/models",
+     "evidence": "model object field"
+    },
+    "context_window": {
+     "section": "api:/v1/models",
+     "evidence": "model object field",
+     "note": "max_input_tokens reported as context window"
+    },
+    "reasoning_efforts": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities object"
+    },
+    "reasoning": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.thinking.supported"
+    },
+    "extended_thinking": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.thinking.supported"
+    },
+    "batch": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.batch.supported"
+    },
+    "citations": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.citations.supported"
+    },
+    "code_execution": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.code_execution.supported"
+    },
+    "pdf_input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.pdf_input.supported"
+    },
+    "structured_outputs": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.structured_outputs.supported"
+    },
+    "modalities.image.input": {
+     "section": "api:/v1/models",
+     "evidence": "capabilities.image_input.supported"
+    },
+    "modalities.text": {
+     "section": "api:/v1/models",
+     "evidence": "Messages API model (text in/out)"
+    },
+    "tool_calling": {
+     "section": "provider_docs",
+     "evidence": "provider-wide statement",
+     "url": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
+    },
+    "streaming": {
+     "section": "provider_docs",
+     "evidence": "provider-wide statement",
+     "url": "https://docs.anthropic.com/en/docs/build-with-claude/streaming"
+    },
+    "endpoints.messages": {
+     "section": "api:/v1/models",
+     "evidence": "listed by the Messages API models endpoint"
+    }
+   },
+   "sources": {
+    "listing": "https://api.anthropic.com/v1/models",
+    "documentation": null
+   },
+   "raw": {
+    "created_at": "2026-12-21T00:00:00Z",
+    "type": "model",
+    "capabilities": {
+     "async_tools": {
+      "supported": true
+     },
+     "batch": {
+      "supported": true
+     },
+     "citations": {
+      "supported": true
+     },
+     "code_execution": {
+      "supported": true
+     },
+     "context_management": {
+      "supported": true,
+      "clear_tool_uses_20250919": {
+       "supported": true
+      },
+      "clear_thinking_20251015": {
+       "supported": true
+      },
+      "compact_20260112": {
+       "supported": true
+      }
+     },
+     "effort": {
+      "supported": true,
+      "low": {
+       "supported": true
+      },
+      "medium": {
+       "supported": true
+      },
+      "high": {
+       "supported": true
+      },
+      "xhigh": {
+       "supported": true
+      },
+      "max": {
+       "supported": true
+      }
+     },
+     "image_input": {
+      "supported": true
+     },
+     "pdf_input": {
+      "supported": true
+     },
+     "server_tools": {
+      "supported": true,
+      "code_execution": {
+       "supported": true
+      },
+      "web_search": {
+       "supported": true
+      }
+     },
+     "structured_outputs": {
+      "supported": true
+     },
+     "thinking": {
+      "supported": true,
+      "types": {
+       "enabled": {
+        "supported": false
+       },
+       "adaptive": {
+        "supported": true
+       },
+       "disabled": {
+        "supported": false
+       },
+       "between_tools": {
+        "supported": false
+       }
+      }
+     }
+    }
+   },
+   "retrieved_at": "2026-12-22T14:01:19Z",
+   "parser_version": "2026.11.19-1",
+   "warnings": [
+    "unrecognised thinking type 'disabled'",
+    "unrecognised thinking type 'between_tools'",
+    "unrecognised capability block 'async_tools'",
+    "unrecognised capability block 'server_tools'"
+   ]
+  },
   "claude-fable-5-2": {
    "provider": "anthropic",
    "model_id": "claude-fable-5-2",
@@ -255,7 +739,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -497,7 +981,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -739,7 +1223,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -980,7 +1464,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1221,7 +1705,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1463,7 +1947,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1705,7 +2189,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -1946,7 +2430,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2188,7 +2672,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2430,7 +2914,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2672,7 +3156,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -2914,7 +3398,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -3154,7 +3638,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -3390,7 +3874,7 @@
      }
     }
    },
-   "retrieved_at": "2026-12-21T15:23:36Z",
+   "retrieved_at": "2026-12-22T14:01:19Z",
    "parser_version": "2026.11.19-1",
    "warnings": [
     "unrecognised thinking type 'disabled'",
@@ -3401,10 +3885,18 @@
   }
  },
  "stats": {
-  "api_models": 14,
-  "models": 14
+  "api_models": 16,
+  "models": 16
  },
  "warnings": [
+  "claude-sonnet-5-6: unrecognised thinking type 'disabled'",
+  "claude-sonnet-5-6: unrecognised thinking type 'between_tools'",
+  "claude-sonnet-5-6: unrecognised capability block 'async_tools'",
+  "claude-sonnet-5-6: unrecognised capability block 'server_tools'",
+  "claude-opus-5-6: unrecognised thinking type 'disabled'",
+  "claude-opus-5-6: unrecognised thinking type 'between_tools'",
+  "claude-opus-5-6: unrecognised capability block 'async_tools'",
+  "claude-opus-5-6: unrecognised capability block 'server_tools'",
   "claude-fable-5-2: unrecognised thinking type 'disabled'",
   "claude-fable-5-2: unrecognised thinking type 'between_tools'",
   "claude-fable-5-2: unrecognised capability block 'async_tools'",
