@@ -1,24 +1,18 @@
 {
  "provider": "inception",
  "first_run": false,
- "previous_retrieved_at": "2026-12-24T13:53:55Z",
- "retrieved_at": "2026-12-25T13:48:10Z",
+ "previous_retrieved_at": "2026-12-25T13:48:10Z",
+ "retrieved_at": "2026-12-26T13:04:40Z",
  "parser_version": "2026.11.19-1",
  "previous_parser_version": "2026.11.19-1",
  "counts": {
-  "previous": 4,
+  "previous": 2,
   "current": 2
  },
  "added_models": [],
- "removed_models": [
-  "mercury-2",
-  "mercury-2.5"
- ],
+ "removed_models": [],
  "added_families": [],
- "removed_families": [
-  "mercury-2",
-  "mercury-2.5"
- ],
+ "removed_families": [],
  "new_snapshots": [],
  "removed_snapshots": [],
  "changed_capabilities": {},
